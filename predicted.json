@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T02:07:51Z",
+ "generatedAt": "2026-11-29T19:17:32Z",
  "event": null,
  "matches": {
   "77": {
@@ -570,9 +570,9 @@
        "name": "David Raya",
        "shortName": "D. Raya",
        "jersey": "1",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Shoulder injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       }
      ],
@@ -634,9 +634,9 @@
        "name": "Declan Rice",
        "shortName": "D. Rice",
        "jersey": "41",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Unspecified injury - 75% chance of playing",
        "returning": false
       }
      ],
@@ -1105,7 +1105,7 @@
       "in": "César Palacios",
       "out": "Oscar Bobb",
       "kind": "unavailable",
-      "reason": "Groin injury - 25% chance of playing"
+      "reason": "Groin injury - Unknown return date"
      }
     ],
     "basedOn": 5
@@ -1485,10 +1485,10 @@
      ],
      [
       {
-       "espnId": "259486",
-       "name": "Eddie Nketiah",
-       "shortName": "E. Nketiah",
-       "jersey": "9",
+       "espnId": "297370",
+       "name": "Yéremy Pino",
+       "shortName": "Y. Pino",
+       "jersey": "10",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -1518,14 +1518,7 @@
       }
      ]
     ],
-    "changes": [
-     {
-      "in": "Eddie Nketiah",
-      "out": "Yéremy Pino",
-      "kind": "unavailable",
-      "reason": "Suspended until 2 Dec"
-     }
-    ],
+    "changes": [],
     "basedOn": 5
    },
    "away": {
@@ -1549,9 +1542,9 @@
        "name": "Lewis Hall",
        "shortName": "L. Hall",
        "jersey": "3",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Unspecified injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
@@ -1601,9 +1594,9 @@
        "name": "Sean Steur",
        "shortName": "S. Steur",
        "jersey": "14",
-       "doubtful": false,
-       "chance": null,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Illness - 75% chance of playing",
        "returning": false
       }
      ],
@@ -1633,9 +1626,9 @@
        "name": "Matias Fernandez-Pardo",
        "shortName": "M. Fernandez-Pardo",
        "jersey": "20",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Unspecified injury - 75% chance of playing",
        "returning": false
       }
      ],
@@ -2055,9 +2048,9 @@
        "name": "Víctor Muñoz",
        "shortName": "V. Muñoz",
        "jersey": "23",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Knee injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       }
      ],
@@ -2094,13 +2087,13 @@
      ],
      [
       {
-       "espnId": "216017",
-       "name": "Olivier Boscagli",
-       "shortName": "O. Boscagli",
-       "jersey": "21",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Illness - 75% chance of playing",
+       "espnId": "246771",
+       "name": "Pascal Struijk",
+       "shortName": "P. Struijk",
+       "jersey": "4",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
@@ -2108,9 +2101,9 @@
        "name": "Lewis Dunk",
        "shortName": "L. Dunk",
        "jersey": "5",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Unspecified injury - 75% chance of playing",
        "returning": false
       },
       {
@@ -2118,9 +2111,9 @@
        "name": "Luka Vuskovic",
        "shortName": "L. Vuskovic",
        "jersey": "44",
-       "doubtful": false,
-       "chance": null,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Ankle injury - 75% chance of playing",
        "returning": false
       },
       {
@@ -2201,7 +2194,14 @@
       }
      ]
     ],
-    "changes": [],
+    "changes": [
+     {
+      "in": "Pascal Struijk",
+      "out": "Olivier Boscagli",
+      "kind": "unavailable",
+      "reason": "Suspended until 5 Dec"
+     }
+    ],
     "basedOn": 5
    }
   },
@@ -2525,12 +2525,12 @@
        "returning": false
       },
       {
-       "espnId": "290207",
-       "name": "Trai Hume",
-       "shortName": "T. Hume",
-       "jersey": "32",
+       "espnId": "250543",
+       "name": "Kevin Danso",
+       "shortName": "K. Danso",
+       "jersey": "4",
        "doubtful": false,
-       "chance": null,
+       "chance": 100,
        "news": "",
        "returning": false
       },
@@ -2569,12 +2569,12 @@
      ],
      [
       {
-       "espnId": "288340",
-       "name": "Enzo Le Fée",
-       "shortName": "E. Le Fée",
-       "jersey": "28",
+       "espnId": "388070",
+       "name": "Dayann Methalie",
+       "shortName": "D. Methalie",
+       "jersey": "6",
        "doubtful": false,
-       "chance": null,
+       "chance": 100,
        "news": "",
        "returning": false
       },
@@ -2589,14 +2589,14 @@
        "returning": true
       },
       {
-       "espnId": "166473",
-       "name": "Thomas Meunier",
-       "shortName": "T. Meunier",
-       "jersey": "12",
+       "espnId": "290207",
+       "name": "Trai Hume",
+       "shortName": "T. Hume",
+       "jersey": "32",
        "doubtful": false,
-       "chance": 100,
+       "chance": null,
        "news": "",
-       "returning": true
+       "returning": false
       }
      ],
      [
@@ -2620,22 +2620,16 @@
       "reason": "Usual starter (4 of last 5 matches)"
      },
      {
-      "in": "Thomas Meunier",
-      "out": "Trai Hume",
-      "kind": "regular",
-      "reason": "Usual starter (4 of last 5 matches)"
-     },
-     {
-      "in": "Trai Hume",
-      "out": "Kevin Danso",
-      "kind": "unavailable",
-      "reason": "Ineligible to face parent club - Expected back 2 Dec"
-     },
-     {
       "in": "Chris Rigg",
       "out": "Granit Xhaka",
       "kind": "unavailable",
       "reason": "Calf injury - Unknown return date"
+     },
+     {
+      "in": "Dayann Methalie",
+      "out": "Enzo Le Fée",
+      "kind": "unavailable",
+      "reason": "Knee injury - 25% chance of playing"
      }
     ],
     "basedOn": 5
