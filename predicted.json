@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T19:17:32Z",
+ "generatedAt": "2026-11-30T01:56:27Z",
  "event": null,
  "matches": {
   "77": {
@@ -636,7 +636,7 @@
        "jersey": "41",
        "doubtful": true,
        "chance": 75,
-       "news": "Unspecified injury - 75% chance of playing",
+       "news": "Leg injury - 75% chance of playing",
        "returning": false
       }
      ],
@@ -1718,9 +1718,9 @@
        "name": "Lewie Coyle",
        "shortName": "L. Coyle",
        "jersey": "2",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Thigh injury - 75% chance of playing",
        "returning": false
       }
      ],
