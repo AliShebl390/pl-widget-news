@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T01:56:27Z",
+ "generatedAt": "2026-12-01T02:15:37Z",
  "event": null,
  "matches": {
   "77": {
@@ -2519,9 +2519,9 @@
        "name": "Omar Alderete",
        "shortName": "O. Alderete",
        "jersey": "15",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Illness - 75% chance of playing",
        "returning": false
       },
       {
@@ -2629,7 +2629,7 @@
       "in": "Dayann Methalie",
       "out": "Enzo Le Fée",
       "kind": "unavailable",
-      "reason": "Knee injury - 25% chance of playing"
+      "reason": "Knee injury - Expected back 13 Dec"
      }
     ],
     "basedOn": 5
