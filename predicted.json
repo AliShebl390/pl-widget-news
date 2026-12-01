@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T02:15:37Z",
+ "generatedAt": "2026-12-01T19:32:21Z",
  "event": null,
  "matches": {
   "77": {
@@ -1622,13 +1622,13 @@
        "returning": false
       },
       {
-       "espnId": "359651",
-       "name": "Matias Fernandez-Pardo",
-       "shortName": "M. Fernandez-Pardo",
-       "jersey": "20",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Unspecified injury - 75% chance of playing",
+       "espnId": "172836",
+       "name": "Jacob Murphy",
+       "shortName": "J. Murphy",
+       "jersey": "23",
+       "doubtful": false,
+       "chance": null,
+       "news": "",
        "returning": false
       }
      ],
@@ -1651,6 +1651,12 @@
       "out": "Joelinton",
       "kind": "unavailable",
       "reason": "Unspecified injury - Unknown return date"
+     },
+     {
+      "in": "Jacob Murphy",
+      "out": "Matias Fernandez-Pardo",
+      "kind": "unavailable",
+      "reason": "Foot injury - Unknown return date"
      }
     ],
     "basedOn": 5
@@ -1718,9 +1724,9 @@
        "name": "Lewie Coyle",
        "shortName": "L. Coyle",
        "jersey": "2",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Thigh injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       }
      ],
@@ -2087,6 +2093,16 @@
      ],
      [
       {
+       "espnId": "306033",
+       "name": "Jaouen Hadjam",
+       "shortName": "J. Hadjam",
+       "jersey": "3",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
+       "returning": false
+      },
+      {
        "espnId": "246771",
        "name": "Pascal Struijk",
        "shortName": "P. Struijk",
@@ -2094,16 +2110,6 @@
        "doubtful": false,
        "chance": 100,
        "news": "",
-       "returning": false
-      },
-      {
-       "espnId": "147106",
-       "name": "Lewis Dunk",
-       "shortName": "L. Dunk",
-       "jersey": "5",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Unspecified injury - 75% chance of playing",
        "returning": false
       },
       {
@@ -2197,6 +2203,12 @@
     "changes": [
      {
       "in": "Pascal Struijk",
+      "out": "Lewis Dunk",
+      "kind": "unavailable",
+      "reason": "Unspecified injury - Unknown return date"
+     },
+     {
+      "in": "Jaouen Hadjam",
       "out": "Olivier Boscagli",
       "kind": "unavailable",
       "reason": "Suspended until 5 Dec"
