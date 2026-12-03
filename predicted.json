@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T16:12:18Z",
+ "generatedAt": "2026-12-03T18:14:50Z",
  "event": null,
  "matches": {
   "77": {
@@ -210,9 +210,9 @@
        "name": "James McAtee",
        "shortName": "J. McAtee",
        "jersey": "24",
-       "doubtful": false,
-       "chance": null,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Hamstring injury - 75% chance of playing",
        "returning": false
       },
       {
@@ -250,10 +250,10 @@
      ],
      [
       {
-       "espnId": "307114",
-       "name": "Liam Delap",
-       "shortName": "L. Delap",
-       "jersey": "19",
+       "espnId": "206227",
+       "name": "Ola Aina",
+       "shortName": "O. Aina",
+       "jersey": "34",
        "doubtful": false,
        "chance": null,
        "news": "",
@@ -267,6 +267,12 @@
       "out": "Nicolás Domínguez",
       "kind": "regular",
       "reason": "Usual starter (4 of last 5 matches)"
+     },
+     {
+      "in": "Ola Aina",
+      "out": "Liam Delap",
+      "kind": "unavailable",
+      "reason": "Suspended until 13 Dec"
      }
     ],
     "basedOn": 5
@@ -480,22 +486,22 @@
        "name": "Elliot Anderson",
        "shortName": "E. Anderson",
        "jersey": "5",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Hip injury - 75% chance of playing",
        "returning": true
       }
      ],
      [
       {
-       "espnId": "283672",
-       "name": "Jérémy Doku",
-       "shortName": "J. Doku",
-       "jersey": "11",
+       "espnId": "273292",
+       "name": "Antoine Semenyo",
+       "shortName": "A. Semenyo",
+       "jersey": "42",
        "doubtful": false,
        "chance": 100,
        "news": "",
-       "returning": false
+       "returning": true
       },
       {
        "espnId": "298008",
@@ -547,6 +553,12 @@
      {
       "in": "Elliot Anderson",
       "out": "Mateo Kovacic",
+      "kind": "regular",
+      "reason": "Usual starter (4 of last 5 matches)"
+     },
+     {
+      "in": "Antoine Semenyo",
+      "out": "Jérémy Doku",
       "kind": "regular",
       "reason": "Usual starter (4 of last 5 matches)"
      },
@@ -634,9 +646,9 @@
        "name": "Declan Rice",
        "shortName": "D. Rice",
        "jersey": "41",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Leg injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       }
      ],
@@ -1447,9 +1459,9 @@
        "name": "Tyrick Mitchell",
        "shortName": "T. Mitchell",
        "jersey": "3",
-       "doubtful": false,
-       "chance": null,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Unspecified injury - 75% chance of playing",
        "returning": false
       },
       {
@@ -1774,10 +1786,10 @@
      ],
      [
       {
-       "espnId": "193010",
-       "name": "Oliver McBurnie",
-       "shortName": "O. McBurnie",
-       "jersey": "9",
+       "espnId": "392320",
+       "name": "Lucas Herrington",
+       "shortName": "L. Herrington",
+       "jersey": "22",
        "doubtful": false,
        "chance": null,
        "news": "",
@@ -1797,6 +1809,12 @@
       "out": "Lucas Herrington",
       "kind": "regular",
       "reason": "Usual starter (3 of last 5 matches)"
+     },
+     {
+      "in": "Lucas Herrington",
+      "out": "Oliver McBurnie",
+      "kind": "unavailable",
+      "reason": "Suspended until 14 Dec"
      }
     ],
     "basedOn": 5
@@ -1874,9 +1892,9 @@
        "name": "Yehor Yarmoliuk",
        "shortName": "Y. Yarmoliuk",
        "jersey": "6",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Knock - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       }
      ],
@@ -1914,10 +1932,10 @@
      ],
      [
       {
-       "espnId": "308932",
-       "name": "Mikkel Damsgaard",
-       "shortName": "M. Damsgaard",
-       "jersey": "24",
+       "espnId": "301894",
+       "name": "Igor Thiago",
+       "shortName": "I. Thiago",
+       "jersey": "9",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -1937,12 +1955,6 @@
       "out": "Sepp van den Berg",
       "kind": "regular",
       "reason": "Usual starter (3 of last 5 matches)"
-     },
-     {
-      "in": "Mikkel Damsgaard",
-      "out": "Igor Thiago",
-      "kind": "unavailable",
-      "reason": "Suspended until 5 Dec"
      }
     ],
     "basedOn": 5
@@ -2093,10 +2105,10 @@
      ],
      [
       {
-       "espnId": "306033",
-       "name": "Jaouen Hadjam",
-       "shortName": "J. Hadjam",
-       "jersey": "3",
+       "espnId": "216017",
+       "name": "Olivier Boscagli",
+       "shortName": "O. Boscagli",
+       "jersey": "21",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -2117,9 +2129,9 @@
        "name": "Luka Vuskovic",
        "shortName": "L. Vuskovic",
        "jersey": "44",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Ankle injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
@@ -2206,12 +2218,6 @@
       "out": "Lewis Dunk",
       "kind": "unavailable",
       "reason": "Unspecified injury - Unknown return date"
-     },
-     {
-      "in": "Jaouen Hadjam",
-      "out": "Olivier Boscagli",
-      "kind": "unavailable",
-      "reason": "Suspended until 5 Dec"
      }
     ],
     "basedOn": 5
@@ -2255,10 +2261,10 @@
        "returning": false
       },
       {
-       "espnId": "340206",
-       "name": "Leny Yoro",
-       "shortName": "L. Yoro",
-       "jersey": "15",
+       "espnId": "157073",
+       "name": "Harry Maguire",
+       "shortName": "H. Maguire",
+       "jersey": "5",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -2354,12 +2360,6 @@
       "out": "Leny Yoro",
       "kind": "regular",
       "reason": "Usual starter (3 of last 5 matches)"
-     },
-     {
-      "in": "Leny Yoro",
-      "out": "Harry Maguire",
-      "kind": "unavailable",
-      "reason": "Suspended until 5 Dec"
      }
     ],
     "basedOn": 5
@@ -2551,9 +2551,9 @@
        "name": "Nordi Mukiele",
        "shortName": "N. Mukiele",
        "jersey": "20",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Leg injury - 75% chance of playing",
        "returning": false
       }
      ],
@@ -2581,12 +2581,12 @@
      ],
      [
       {
-       "espnId": "388070",
-       "name": "Dayann Methalie",
-       "shortName": "D. Methalie",
-       "jersey": "6",
+       "espnId": "387460",
+       "name": "Tymur Tutierov",
+       "shortName": "T. Tutierov",
+       "jersey": "57",
        "doubtful": false,
-       "chance": 100,
+       "chance": null,
        "news": "",
        "returning": false
       },
@@ -2613,14 +2613,14 @@
      ],
      [
       {
-       "espnId": "387460",
-       "name": "Tymur Tutierov",
-       "shortName": "T. Tutierov",
-       "jersey": "57",
-       "doubtful": false,
-       "chance": null,
-       "news": "",
-       "returning": false
+       "espnId": "282229",
+       "name": "Brian Brobbey",
+       "shortName": "B. Brobbey",
+       "jersey": "9",
+       "doubtful": true,
+       "chance": 50,
+       "news": "Muscular injury - 50% chance of playing",
+       "returning": true
       }
      ]
     ],
@@ -2632,13 +2632,19 @@
       "reason": "Usual starter (4 of last 5 matches)"
      },
      {
+      "in": "Brian Brobbey",
+      "out": "Tymur Tutierov",
+      "kind": "regular",
+      "reason": "Usual starter (3 of last 5 matches)"
+     },
+     {
       "in": "Chris Rigg",
       "out": "Granit Xhaka",
       "kind": "unavailable",
       "reason": "Calf injury - Unknown return date"
      },
      {
-      "in": "Dayann Methalie",
+      "in": "Tymur Tutierov",
       "out": "Enzo Le Fée",
       "kind": "unavailable",
       "reason": "Knee injury - Expected back 13 Dec"
@@ -2699,9 +2705,9 @@
        "name": "Gabriel Gudmundsson",
        "shortName": "G. Gudmundsson",
        "jersey": "3",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 50,
+       "news": "Back injury - 50% chance of playing",
        "returning": false
       },
       {
@@ -2725,12 +2731,12 @@
        "returning": false
       },
       {
-       "espnId": "259653",
-       "name": "Brenden Aaronson",
-       "shortName": "B. Aaronson",
-       "jersey": "11",
+       "espnId": "243408",
+       "name": "Jayden Bogle",
+       "shortName": "J. Bogle",
+       "jersey": "2",
        "doubtful": false,
-       "chance": null,
+       "chance": 100,
        "news": "",
        "returning": false
       }
@@ -2770,14 +2776,7 @@
       }
      ]
     ],
-    "changes": [
-     {
-      "in": "Brenden Aaronson",
-      "out": "Jayden Bogle",
-      "kind": "unavailable",
-      "reason": "Suspended until 5 Dec"
-     }
-    ],
+    "changes": [],
     "basedOn": 5
    }
   }
