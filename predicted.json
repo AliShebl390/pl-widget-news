@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T18:14:50Z",
+ "generatedAt": "2026-12-04T09:44:16Z",
  "event": null,
  "matches": {
   "77": {
@@ -1301,9 +1301,9 @@
        "name": "Tosin Adarabioyo",
        "shortName": "T. Adarabioyo",
        "jersey": "4",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Calf injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
@@ -1696,9 +1696,9 @@
        "name": "Ryan Giles",
        "shortName": "R. Giles",
        "jersey": "3",
-       "doubtful": false,
-       "chance": null,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Thigh injury - 75% chance of playing",
        "returning": true
       },
       {
