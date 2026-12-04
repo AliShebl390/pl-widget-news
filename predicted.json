@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T09:44:16Z",
+ "generatedAt": "2026-12-04T19:09:02Z",
  "event": null,
  "matches": {
   "77": {
@@ -62,10 +62,10 @@
        "returning": false
       },
       {
-       "espnId": "228393",
-       "name": "Exequiel Palacios",
-       "shortName": "E. Palacios",
-       "jersey": "25",
+       "espnId": "336794",
+       "name": "Abdoul Ouattara",
+       "shortName": "A. Ouattara",
+       "jersey": "42",
        "doubtful": false,
        "chance": null,
        "news": "",
@@ -133,6 +133,12 @@
       "out": "Abdoul Ouattara",
       "kind": "regular",
       "reason": "Usual starter (4 of last 5 matches)"
+     },
+     {
+      "in": "Abdoul Ouattara",
+      "out": "Exequiel Palacios",
+      "kind": "unavailable",
+      "reason": "Hamstring injury - Unknown return date"
      }
     ],
     "basedOn": 5
@@ -206,13 +212,13 @@
        "returning": false
       },
       {
-       "espnId": "298518",
-       "name": "James McAtee",
-       "shortName": "J. McAtee",
-       "jersey": "24",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Hamstring injury - 75% chance of playing",
+       "espnId": "206227",
+       "name": "Ola Aina",
+       "shortName": "O. Aina",
+       "jersey": "34",
+       "doubtful": false,
+       "chance": null,
+       "news": "",
        "returning": false
       },
       {
@@ -250,12 +256,12 @@
      ],
      [
       {
-       "espnId": "206227",
-       "name": "Ola Aina",
-       "shortName": "O. Aina",
-       "jersey": "34",
+       "espnId": "238990",
+       "name": "Nikola Milenkovic",
+       "shortName": "N. Milenkovic",
+       "jersey": "31",
        "doubtful": false,
-       "chance": null,
+       "chance": 100,
        "news": "",
        "returning": false
       }
@@ -270,6 +276,12 @@
      },
      {
       "in": "Ola Aina",
+      "out": "James McAtee",
+      "kind": "unavailable",
+      "reason": "Hamstring injury - Expected back 2 Jan"
+     },
+     {
+      "in": "Nikola Milenkovic",
       "out": "Liam Delap",
       "kind": "unavailable",
       "reason": "Suspended until 13 Dec"
@@ -486,9 +498,9 @@
        "name": "Elliot Anderson",
        "shortName": "E. Anderson",
        "jersey": "5",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Hip injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": true
       }
      ],
@@ -1602,13 +1614,13 @@
        "returning": false
       },
       {
-       "espnId": "384372",
-       "name": "Sean Steur",
-       "shortName": "S. Steur",
-       "jersey": "14",
+       "espnId": "202232",
+       "name": "Joelinton",
+       "shortName": "Joelinton",
+       "jersey": "7",
        "doubtful": true,
-       "chance": 75,
-       "news": "Illness - 75% chance of playing",
+       "chance": 50,
+       "news": "Unspecified injury - 50% chance of playing",
        "returning": false
       }
      ],
@@ -1634,13 +1646,13 @@
        "returning": false
       },
       {
-       "espnId": "172836",
-       "name": "Jacob Murphy",
-       "shortName": "J. Murphy",
-       "jersey": "23",
-       "doubtful": false,
-       "chance": null,
-       "news": "",
+       "espnId": "359651",
+       "name": "Matias Fernandez-Pardo",
+       "shortName": "M. Fernandez-Pardo",
+       "jersey": "20",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Foot injury - 75% chance of playing",
        "returning": false
       }
      ],
@@ -1657,20 +1669,7 @@
       }
      ]
     ],
-    "changes": [
-     {
-      "in": "Sean Steur",
-      "out": "Joelinton",
-      "kind": "unavailable",
-      "reason": "Unspecified injury - Unknown return date"
-     },
-     {
-      "in": "Jacob Murphy",
-      "out": "Matias Fernandez-Pardo",
-      "kind": "unavailable",
-      "reason": "Foot injury - Unknown return date"
-     }
-    ],
+    "changes": [],
     "basedOn": 5
    }
   },
@@ -1706,9 +1705,9 @@
        "name": "Nobel Mendy",
        "shortName": "N. Mendy",
        "jersey": "32",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Head injury - 75% chance of playing",
        "returning": true
       },
       {
@@ -1768,9 +1767,9 @@
        "name": "Matt Crooks",
        "shortName": "M. Crooks",
        "jersey": "25",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Head injury - 75% chance of playing",
        "returning": false
       },
       {
