@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T19:09:02Z",
+ "generatedAt": "2026-12-05T19:18:01Z",
  "event": null,
  "matches": {
   "77": {
@@ -1695,9 +1695,9 @@
        "name": "Ryan Giles",
        "shortName": "R. Giles",
        "jersey": "3",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Thigh injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": true
       },
       {
@@ -1705,9 +1705,9 @@
        "name": "Nobel Mendy",
        "shortName": "N. Mendy",
        "jersey": "32",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Head injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": true
       },
       {
@@ -1767,9 +1767,9 @@
        "name": "Matt Crooks",
        "shortName": "M. Crooks",
        "jersey": "25",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Head injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
@@ -1785,12 +1785,12 @@
      ],
      [
       {
-       "espnId": "392320",
-       "name": "Lucas Herrington",
-       "shortName": "L. Herrington",
-       "jersey": "22",
+       "espnId": "193010",
+       "name": "Oliver McBurnie",
+       "shortName": "O. McBurnie",
+       "jersey": "9",
        "doubtful": false,
-       "chance": null,
+       "chance": 100,
        "news": "",
        "returning": false
       }
@@ -1808,12 +1808,6 @@
       "out": "Lucas Herrington",
       "kind": "regular",
       "reason": "Usual starter (3 of last 5 matches)"
-     },
-     {
-      "in": "Lucas Herrington",
-      "out": "Oliver McBurnie",
-      "kind": "unavailable",
-      "reason": "Suspended until 14 Dec"
      }
     ],
     "basedOn": 5
@@ -2029,10 +2023,10 @@
        "returning": false
       },
       {
-       "espnId": "249299",
-       "name": "Alexis Mac Allister",
-       "shortName": "A. Mac Allister",
-       "jersey": "10",
+       "espnId": "350661",
+       "name": "Lewis Koumas",
+       "shortName": "L. Koumas",
+       "jersey": "67",
        "doubtful": false,
        "chance": null,
        "news": "",
@@ -2041,10 +2035,10 @@
      ],
      [
       {
-       "espnId": "328238",
-       "name": "Bradley Barcola",
-       "shortName": "B. Barcola",
-       "jersey": "29",
+       "espnId": "226177",
+       "name": "Kostas Tsimikas",
+       "shortName": "K. Tsimikas",
+       "jersey": "21",
        "doubtful": false,
        "chance": null,
        "news": "",
@@ -2084,7 +2078,20 @@
       }
      ]
     ],
-    "changes": [],
+    "changes": [
+     {
+      "in": "Lewis Koumas",
+      "out": "Alexis Mac Allister",
+      "kind": "unavailable",
+      "reason": "Suspended until 19 Dec"
+     },
+     {
+      "in": "Kostas Tsimikas",
+      "out": "Bradley Barcola",
+      "kind": "unavailable",
+      "reason": "Suspended until 19 Dec"
+     }
+    ],
     "basedOn": 5
    },
    "away": {
@@ -2264,9 +2271,9 @@
        "name": "Harry Maguire",
        "shortName": "H. Maguire",
        "jersey": "5",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Unspecified injury - 75% chance of playing",
        "returning": false
       },
       {
@@ -2704,9 +2711,9 @@
        "name": "Gabriel Gudmundsson",
        "shortName": "G. Gudmundsson",
        "jersey": "3",
-       "doubtful": true,
-       "chance": 50,
-       "news": "Back injury - 50% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
@@ -2746,9 +2753,9 @@
        "name": "Noah Okafor",
        "shortName": "N. Okafor",
        "jersey": "19",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Knock - 75% chance of playing",
        "returning": false
       },
       {
