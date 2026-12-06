@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T01:43:02Z",
+ "generatedAt": "2026-12-06T10:27:09Z",
  "event": null,
  "matches": {
   "77": {
@@ -316,9 +316,9 @@
        "name": "Tyrone Mings",
        "shortName": "T. Mings",
        "jersey": "5",
-       "doubtful": false,
-       "chance": null,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Hamstring injury - 75% chance of playing",
        "returning": false
       },
       {
