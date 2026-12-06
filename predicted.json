@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T19:18:01Z",
+ "generatedAt": "2026-12-06T01:43:02Z",
  "event": null,
  "matches": {
   "77": {
@@ -256,10 +256,10 @@
      ],
      [
       {
-       "espnId": "238990",
-       "name": "Nikola Milenkovic",
-       "shortName": "N. Milenkovic",
-       "jersey": "31",
+       "espnId": "307114",
+       "name": "Liam Delap",
+       "shortName": "L. Delap",
+       "jersey": "19",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -279,12 +279,6 @@
       "out": "James McAtee",
       "kind": "unavailable",
       "reason": "Hamstring injury - Expected back 2 Jan"
-     },
-     {
-      "in": "Nikola Milenkovic",
-      "out": "Liam Delap",
-      "kind": "unavailable",
-      "reason": "Suspended until 13 Dec"
      }
     ],
     "basedOn": 5
@@ -2153,12 +2147,12 @@
      ],
      [
       {
-       "espnId": "387489",
-       "name": "Chema Andrés",
-       "shortName": "C. Andrés",
-       "jersey": "14",
+       "espnId": "359400",
+       "name": "Ibrahim Osman",
+       "shortName": "I. Osman",
+       "jersey": "15",
        "doubtful": false,
-       "chance": 100,
+       "chance": null,
        "news": "",
        "returning": false
       },
@@ -2224,6 +2218,12 @@
       "out": "Lewis Dunk",
       "kind": "unavailable",
       "reason": "Unspecified injury - Unknown return date"
+     },
+     {
+      "in": "Ibrahim Osman",
+      "out": "Chema Andrés",
+      "kind": "unavailable",
+      "reason": "Suspended until 20 Dec"
      }
     ],
     "basedOn": 5
@@ -2272,8 +2272,8 @@
        "shortName": "H. Maguire",
        "jersey": "5",
        "doubtful": true,
-       "chance": 75,
-       "news": "Unspecified injury - 75% chance of playing",
+       "chance": 50,
+       "news": "Unspecified injury - 50% chance of playing",
        "returning": false
       },
       {
@@ -2281,9 +2281,9 @@
        "name": "Luke Shaw",
        "shortName": "L. Shaw",
        "jersey": "23",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 50,
+       "news": "Unspecified injury - 50% chance of playing",
        "returning": true
       }
      ],
