@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T10:27:09Z",
+ "generatedAt": "2026-12-06T19:18:40Z",
  "event": null,
  "matches": {
   "77": {
@@ -762,10 +762,10 @@
        "returning": false
       },
       {
-       "espnId": "311963",
-       "name": "Merlin Röhl",
-       "shortName": "M. Röhl",
-       "jersey": "34",
+       "espnId": "155226",
+       "name": "James Tarkowski",
+       "shortName": "J. Tarkowski",
+       "jersey": "6",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -855,12 +855,6 @@
       "out": "Merlin Röhl",
       "kind": "regular",
       "reason": "Usual starter (4 of last 5 matches)"
-     },
-     {
-      "in": "Merlin Röhl",
-      "out": "James Tarkowski",
-      "kind": "unavailable",
-      "reason": "Suspended until 13 Dec"
      }
     ],
     "basedOn": 5
@@ -1021,13 +1015,13 @@
        "returning": false
       },
       {
-       "espnId": "263110",
-       "name": "Calvin Bassey",
-       "shortName": "C. Bassey",
-       "jersey": "3",
-       "doubtful": false,
-       "chance": null,
-       "news": "",
+       "espnId": "241328",
+       "name": "Ryan Sessegnon",
+       "shortName": "R. Sessegnon",
+       "jersey": "30",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Thigh injury - 75% chance of playing",
        "returning": false
       },
       {
@@ -1089,9 +1083,9 @@
        "name": "Josh King",
        "shortName": "J. King",
        "jersey": "24",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Ankle injury - 75% chance of playing",
        "returning": false
       },
       {
@@ -1119,6 +1113,12 @@
      ]
     ],
     "changes": [
+     {
+      "in": "Ryan Sessegnon",
+      "out": "Calvin Bassey",
+      "kind": "unavailable",
+      "reason": "Suspended until 19 Dec"
+     },
      {
       "in": "César Palacios",
       "out": "Oscar Bobb",
@@ -1612,9 +1612,9 @@
        "name": "Joelinton",
        "shortName": "Joelinton",
        "jersey": "7",
-       "doubtful": true,
-       "chance": 50,
-       "news": "Unspecified injury - 50% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       }
      ],
@@ -1644,9 +1644,9 @@
        "name": "Matias Fernandez-Pardo",
        "shortName": "M. Fernandez-Pardo",
        "jersey": "20",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Foot injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       }
      ],
@@ -2557,9 +2557,9 @@
        "name": "Nordi Mukiele",
        "shortName": "N. Mukiele",
        "jersey": "20",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Leg injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       }
      ],
