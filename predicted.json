@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T19:18:40Z",
+ "generatedAt": "2026-12-07T01:53:20Z",
  "event": null,
  "matches": {
   "77": {
@@ -2293,9 +2293,9 @@
        "name": "Kobbie Mainoo",
        "shortName": "K. Mainoo",
        "jersey": "37",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Illness - 75% chance of playing",
        "returning": true
       },
       {
