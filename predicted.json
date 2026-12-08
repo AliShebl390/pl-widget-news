@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T01:53:20Z",
+ "generatedAt": "2026-12-08T02:05:53Z",
  "event": null,
  "matches": {
   "77": {
@@ -2261,9 +2261,9 @@
        "name": "Lisandro Martínez",
        "shortName": "L. Martínez",
        "jersey": "6",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Unspecified injury - 75% chance of playing",
        "returning": false
       },
       {
@@ -2282,8 +2282,8 @@
        "shortName": "L. Shaw",
        "jersey": "23",
        "doubtful": true,
-       "chance": 50,
-       "news": "Unspecified injury - 50% chance of playing",
+       "chance": 75,
+       "news": "Unspecified injury - 75% chance of playing",
        "returning": true
       }
      ],
@@ -2331,14 +2331,14 @@
        "returning": false
       },
       {
-       "espnId": "291630",
-       "name": "Amad Diallo",
-       "shortName": "A. Diallo",
-       "jersey": "16",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
-       "returning": false
+       "espnId": "230945",
+       "name": "Marcus Rashford",
+       "shortName": "M. Rashford",
+       "jersey": "9",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Hip injury - 75% chance of playing",
+       "returning": true
       }
      ],
      [
@@ -2364,6 +2364,12 @@
      {
       "in": "Luke Shaw",
       "out": "Leny Yoro",
+      "kind": "regular",
+      "reason": "Usual starter (3 of last 5 matches)"
+     },
+     {
+      "in": "Marcus Rashford",
+      "out": "Amad Diallo",
       "kind": "regular",
       "reason": "Usual starter (3 of last 5 matches)"
      }
