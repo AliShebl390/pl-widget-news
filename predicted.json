@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T00:45:41Z",
+ "generatedAt": "2026-12-09T12:49:55Z",
  "event": null,
  "matches": {
   "77": {
@@ -1412,7 +1412,133 @@
    }
   },
   "75": {
-   "home": null,
+   "home": {
+    "formation": "3-4-2-1",
+    "lineup": [
+     [
+      {
+       "espnId": "195738",
+       "name": "Walter Benítez",
+       "shortName": "W. Benítez",
+       "jersey": "44",
+       "doubtful": false,
+       "chance": null,
+       "news": "",
+       "returning": false
+      }
+     ],
+     [
+      {
+       "espnId": "388605",
+       "name": "Honest Ahanor",
+       "shortName": "H. Ahanor",
+       "jersey": "21",
+       "doubtful": false,
+       "chance": null,
+       "news": "",
+       "returning": false
+      },
+      {
+       "espnId": "272585",
+       "name": "Chris Richards",
+       "shortName": "C. Richards",
+       "jersey": "26",
+       "doubtful": false,
+       "chance": null,
+       "news": "",
+       "returning": false
+      },
+      {
+       "espnId": "386252",
+       "name": "Jaydee Canvot",
+       "shortName": "J. Canvot",
+       "jersey": "6",
+       "doubtful": false,
+       "chance": null,
+       "news": "",
+       "returning": false
+      }
+     ],
+     [
+      {
+       "espnId": "300853",
+       "name": "Tyrick Mitchell",
+       "shortName": "T. Mitchell",
+       "jersey": "3",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Unspecified injury - 75% chance of playing",
+       "returning": false
+      },
+      {
+       "espnId": "282230",
+       "name": "Quinten Timber",
+       "shortName": "Q. Timber",
+       "jersey": "23",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
+       "returning": false
+      },
+      {
+       "espnId": "333419",
+       "name": "Adam Wharton",
+       "shortName": "A. Wharton",
+       "jersey": "20",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
+       "returning": false
+      },
+      {
+       "espnId": "332648",
+       "name": "Anan Khalaili",
+       "shortName": "A. Khalaili",
+       "jersey": "25",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
+       "returning": false
+      }
+     ],
+     [
+      {
+       "espnId": "297370",
+       "name": "Yéremy Pino",
+       "shortName": "Y. Pino",
+       "jersey": "10",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
+       "returning": false
+      },
+      {
+       "espnId": "219362",
+       "name": "Daichi Kamada",
+       "shortName": "D. Kamada",
+       "jersey": "18",
+       "doubtful": false,
+       "chance": null,
+       "news": "",
+       "returning": false
+      }
+     ],
+     [
+      {
+       "espnId": "252747",
+       "name": "Jørgen Strand Larsen",
+       "shortName": "J. Larsen",
+       "jersey": "22",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
+       "returning": false
+      }
+     ]
+    ],
+    "changes": [],
+    "basedOn": 5
+   },
    "away": {
     "formation": "4-2-3-1",
     "lineup": [
