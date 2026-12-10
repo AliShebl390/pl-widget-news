@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T12:49:55Z",
+ "generatedAt": "2026-12-10T04:11:53Z",
  "event": null,
  "matches": {
   "77": {
@@ -2021,9 +2021,9 @@
        "name": "Cody Gakpo",
        "shortName": "C. Gakpo",
        "jersey": "18",
-       "doubtful": true,
-       "chance": 50,
-       "news": "Calf injury - 50% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       }
      ],
