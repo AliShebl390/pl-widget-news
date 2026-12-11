@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T19:44:56Z",
+ "generatedAt": "2026-12-11T10:17:47Z",
  "event": null,
  "matches": {
   "77": {
@@ -2533,9 +2533,9 @@
        "name": "Reinildo Mandava",
        "shortName": "R. Mandava",
        "jersey": "17",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Unspecified injury - 75% chance of playing",
        "returning": false
       },
       {
@@ -2575,9 +2575,9 @@
        "name": "Noah Sadiki",
        "shortName": "N. Sadiki",
        "jersey": "27",
-       "doubtful": false,
-       "chance": null,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Calf injury - 75% chance of playing",
        "returning": false
       },
       {
