@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T10:17:47Z",
+ "generatedAt": "2026-12-12T04:15:06Z",
  "event": null,
  "matches": {
   "77": {
@@ -720,7 +720,7 @@
       "in": "Eberechi Eze",
       "out": "Bukayo Saka",
       "kind": "unavailable",
-      "reason": "Thigh injury - Expected back 20 Dec"
+      "reason": "Thigh injury - Expected back 27 Dec"
      }
     ],
     "basedOn": 5
@@ -1015,13 +1015,13 @@
        "returning": false
       },
       {
-       "espnId": "241328",
-       "name": "Ryan Sessegnon",
-       "shortName": "R. Sessegnon",
-       "jersey": "30",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Thigh injury - 75% chance of playing",
+       "espnId": "196081",
+       "name": "Joachim Andersen",
+       "shortName": "J. Andersen",
+       "jersey": "5",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
@@ -1079,22 +1079,22 @@
        "returning": false
       },
       {
-       "espnId": "409541",
-       "name": "Josh King",
-       "shortName": "J. King",
-       "jersey": "24",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Ankle injury - 75% chance of playing",
-       "returning": false
-      },
-      {
        "espnId": "12172",
        "name": "César Palacios",
        "shortName": "C. Palacios",
        "jersey": "8",
        "doubtful": false,
        "chance": null,
+       "news": "",
+       "returning": false
+      },
+      {
+       "espnId": "140033",
+       "name": "Tom Cairney",
+       "shortName": "T. Cairney",
+       "jersey": "10",
+       "doubtful": false,
+       "chance": 100,
        "news": "",
        "returning": false
       }
@@ -1114,13 +1114,19 @@
     ],
     "changes": [
      {
-      "in": "Ryan Sessegnon",
+      "in": "Joachim Andersen",
       "out": "Calvin Bassey",
       "kind": "unavailable",
       "reason": "Suspended until 19 Dec"
      },
      {
       "in": "César Palacios",
+      "out": "Josh King",
+      "kind": "unavailable",
+      "reason": "Ankle injury - Expected back 16 Jan"
+     },
+     {
+      "in": "Tom Cairney",
       "out": "Oscar Bobb",
       "kind": "unavailable",
       "reason": "Groin injury - Expected back 16 Jan"
@@ -1147,10 +1153,10 @@
      ],
      [
       {
-       "espnId": "308947",
-       "name": "Malo Gusto",
-       "shortName": "M. Gusto",
-       "jersey": "27",
+       "espnId": "270190",
+       "name": "Wesley Fofana",
+       "shortName": "W. Fofana",
+       "jersey": "3",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -1167,10 +1173,10 @@
        "returning": false
       },
       {
-       "espnId": "270190",
-       "name": "Wesley Fofana",
-       "shortName": "W. Fofana",
-       "jersey": "3",
+       "espnId": "265918",
+       "name": "Maxence Lacroix",
+       "shortName": "M. Lacroix",
+       "jersey": "5",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -1257,12 +1263,6 @@
     "changes": [
      {
       "in": "Wesley Fofana",
-      "out": "Maxence Lacroix",
-      "kind": "unavailable",
-      "reason": "Hamstring injury - Unknown return date"
-     },
-     {
-      "in": "Malo Gusto",
       "out": "Jorrel Hato",
       "kind": "unavailable",
       "reason": "Back injury - Unknown return date"
@@ -1843,14 +1843,14 @@
        "returning": false
       },
       {
-       "espnId": "376683",
-       "name": "Jannik Schuster",
-       "shortName": "J. Schuster",
-       "jersey": "44",
+       "espnId": "270507",
+       "name": "Sepp van den Berg",
+       "shortName": "S. van den Berg",
+       "jersey": "4",
        "doubtful": false,
        "chance": 100,
        "news": "",
-       "returning": true
+       "returning": false
       },
       {
        "espnId": "356640",
@@ -1936,12 +1936,6 @@
       "out": "Mathias Jensen",
       "kind": "regular",
       "reason": "Usual starter (4 of last 5 matches)"
-     },
-     {
-      "in": "Jannik Schuster",
-      "out": "Sepp van den Berg",
-      "kind": "regular",
-      "reason": "Usual starter (3 of last 5 matches)"
      }
     ],
     "basedOn": 5
@@ -1980,8 +1974,8 @@
        "shortName": "V. van Dijk",
        "jersey": "4",
        "doubtful": true,
-       "chance": 75,
-       "news": "Knee injury - 75% chance of playing",
+       "chance": 50,
+       "news": "Knee injury - 50% chance of playing",
        "returning": false
       },
       {
@@ -2217,7 +2211,7 @@
       "in": "Pascal Struijk",
       "out": "Lewis Dunk",
       "kind": "unavailable",
-      "reason": "Unspecified injury - Unknown return date"
+      "reason": "Hip injury - Unknown return date"
      },
      {
       "in": "Ibrahim Osman",
@@ -2257,13 +2251,13 @@
        "returning": false
       },
       {
-       "espnId": "233937",
-       "name": "Lisandro Martínez",
-       "shortName": "L. Martínez",
-       "jersey": "6",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Unspecified injury - 75% chance of playing",
+       "espnId": "366781",
+       "name": "Patrick Dorgu",
+       "shortName": "P. Dorgu",
+       "jersey": "13",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
@@ -2372,6 +2366,12 @@
       "out": "Amad Diallo",
       "kind": "regular",
       "reason": "Usual starter (3 of last 5 matches)"
+     },
+     {
+      "in": "Patrick Dorgu",
+      "out": "Lisandro Martínez",
+      "kind": "unavailable",
+      "reason": "Unspecified injury - 25% chance of playing"
      }
     ],
     "basedOn": 5
@@ -2630,8 +2630,8 @@
        "shortName": "B. Brobbey",
        "jersey": "9",
        "doubtful": true,
-       "chance": 50,
-       "news": "Muscular injury - 50% chance of playing",
+       "chance": 75,
+       "news": "Muscular injury - 75% chance of playing",
        "returning": true
       }
      ]
@@ -2659,7 +2659,7 @@
       "in": "Tymur Tutierov",
       "out": "Enzo Le Fée",
       "kind": "unavailable",
-      "reason": "Knee injury - Expected back 13 Dec"
+      "reason": "Knee injury - Unknown return date"
      }
     ],
     "basedOn": 5
@@ -2755,13 +2755,13 @@
      ],
      [
       {
-       "espnId": "270641",
-       "name": "Noah Okafor",
-       "shortName": "N. Okafor",
-       "jersey": "19",
+       "espnId": "258956",
+       "name": "Lukas Nmecha",
+       "shortName": "L. Nmecha",
+       "jersey": "14",
        "doubtful": true,
        "chance": 75,
-       "news": "Knock - 75% chance of playing",
+       "news": "Illness - 75% chance of playing",
        "returning": false
       },
       {
@@ -2769,9 +2769,9 @@
        "name": "Anton Stach",
        "shortName": "A. Stach",
        "jersey": "18",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Hip injury - 75% chance of playing",
        "returning": false
       }
      ],
@@ -2788,7 +2788,14 @@
       }
      ]
     ],
-    "changes": [],
+    "changes": [
+     {
+      "in": "Lukas Nmecha",
+      "out": "Noah Okafor",
+      "kind": "unavailable",
+      "reason": "Thigh injury - Expected back 1 Jan"
+     }
+    ],
     "basedOn": 5
    }
   }
