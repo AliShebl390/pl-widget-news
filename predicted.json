@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T04:15:06Z",
+ "generatedAt": "2026-12-12T19:48:42Z",
  "event": null,
  "matches": {
   "77": {
@@ -1015,10 +1015,10 @@
        "returning": false
       },
       {
-       "espnId": "196081",
-       "name": "Joachim Andersen",
-       "shortName": "J. Andersen",
-       "jersey": "5",
+       "espnId": "263110",
+       "name": "Calvin Bassey",
+       "shortName": "C. Bassey",
+       "jersey": "3",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -1113,12 +1113,6 @@
      ]
     ],
     "changes": [
-     {
-      "in": "Joachim Andersen",
-      "out": "Calvin Bassey",
-      "kind": "unavailable",
-      "reason": "Suspended until 19 Dec"
-     },
      {
       "in": "César Palacios",
       "out": "Josh King",
@@ -1837,9 +1831,9 @@
        "name": "Kristoffer Ajer",
        "shortName": "K. Ajer",
        "jersey": "20",
-       "doubtful": false,
-       "chance": null,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Illness - 75% chance of playing",
        "returning": false
       },
       {
@@ -1879,9 +1873,9 @@
        "name": "Yehor Yarmoliuk",
        "shortName": "Y. Yarmoliuk",
        "jersey": "6",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Concussion - 75% chance of playing",
        "returning": false
       }
      ],
@@ -2011,10 +2005,10 @@
        "returning": false
       },
       {
-       "espnId": "249524",
-       "name": "Cody Gakpo",
-       "shortName": "C. Gakpo",
-       "jersey": "18",
+       "espnId": "249299",
+       "name": "Alexis Mac Allister",
+       "shortName": "A. Mac Allister",
+       "jersey": "10",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -2023,12 +2017,12 @@
      ],
      [
       {
-       "espnId": "350661",
-       "name": "Lewis Koumas",
-       "shortName": "L. Koumas",
-       "jersey": "67",
+       "espnId": "328238",
+       "name": "Bradley Barcola",
+       "shortName": "B. Barcola",
+       "jersey": "29",
        "doubtful": false,
-       "chance": null,
+       "chance": 100,
        "news": "",
        "returning": false
       },
@@ -2066,20 +2060,7 @@
       }
      ]
     ],
-    "changes": [
-     {
-      "in": "Cody Gakpo",
-      "out": "Alexis Mac Allister",
-      "kind": "unavailable",
-      "reason": "Suspended until 19 Dec"
-     },
-     {
-      "in": "Lewis Koumas",
-      "out": "Bradley Barcola",
-      "kind": "unavailable",
-      "reason": "Suspended until 19 Dec"
-     }
-    ],
+    "changes": [],
     "basedOn": 5
    },
    "away": {
@@ -2759,9 +2740,9 @@
        "name": "Lukas Nmecha",
        "shortName": "L. Nmecha",
        "jersey": "14",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Illness - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
@@ -2769,9 +2750,9 @@
        "name": "Anton Stach",
        "shortName": "A. Stach",
        "jersey": "18",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Hip injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       }
      ],
