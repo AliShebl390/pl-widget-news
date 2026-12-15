@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T00:59:34Z",
+ "generatedAt": "2026-12-15T12:42:41Z",
  "event": null,
  "matches": {
   "77": {
@@ -1307,9 +1307,9 @@
        "name": "Tosin Adarabioyo",
        "shortName": "T. Adarabioyo",
        "jersey": "4",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Unspecified injury - 75% chance of playing",
        "returning": false
       },
       {
@@ -1317,9 +1317,9 @@
        "name": "Jan Paul van Hecke",
        "shortName": "J. van Hecke",
        "jersey": "6",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Illness - 75% chance of playing",
        "returning": false
       }
      ],
@@ -1329,9 +1329,9 @@
        "name": "Sandro Tonali",
        "shortName": "S. Tonali",
        "jersey": "16",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Unspecified injury - 75% chance of playing",
        "returning": false
       }
      ],
@@ -1783,9 +1783,9 @@
        "name": "Oliver McBurnie",
        "shortName": "O. McBurnie",
        "jersey": "9",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Thigh injury - 75% chance of playing",
        "returning": false
       }
      ]
