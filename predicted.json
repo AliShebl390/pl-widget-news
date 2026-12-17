@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T13:12:29Z",
+ "generatedAt": "2026-12-17T18:28:04Z",
  "event": null,
  "matches": {
   "77": {
@@ -1209,9 +1209,9 @@
        "name": "Moisés Caicedo",
        "shortName": "M. Caicedo",
        "jersey": "25",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Back injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       }
      ],
@@ -1249,13 +1249,13 @@
      ],
      [
       {
-       "espnId": "115271",
-       "name": "Danny Welbeck",
-       "shortName": "D. Welbeck",
-       "jersey": "18",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "espnId": "284960",
+       "name": "João Pedro",
+       "shortName": "João Pedro",
+       "jersey": "9",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Thigh injury - 75% chance of playing",
        "returning": false
       }
      ]
@@ -1266,12 +1266,6 @@
       "out": "Jorrel Hato",
       "kind": "unavailable",
       "reason": "Back injury - Unknown return date"
-     },
-     {
-      "in": "Danny Welbeck",
-      "out": "João Pedro",
-      "kind": "unavailable",
-      "reason": "Thigh injury - Unknown return date"
      }
     ],
     "basedOn": 5
@@ -1779,13 +1773,13 @@
      ],
      [
       {
-       "espnId": "193010",
-       "name": "Oliver McBurnie",
-       "shortName": "O. McBurnie",
-       "jersey": "9",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Thigh injury - 75% chance of playing",
+       "espnId": "392320",
+       "name": "Lucas Herrington",
+       "shortName": "L. Herrington",
+       "jersey": "22",
+       "doubtful": false,
+       "chance": null,
+       "news": "",
        "returning": false
       }
      ]
@@ -1802,6 +1796,12 @@
       "out": "Lucas Herrington",
       "kind": "regular",
       "reason": "Usual starter (3 of last 5 matches)"
+     },
+     {
+      "in": "Lucas Herrington",
+      "out": "Oliver McBurnie",
+      "kind": "unavailable",
+      "reason": "Thigh injury - Unknown return date"
      }
     ],
     "basedOn": 5
@@ -2692,9 +2692,9 @@
        "name": "James Justin",
        "shortName": "J. Justin",
        "jersey": "24",
-       "doubtful": false,
-       "chance": null,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Knock - 75% chance of playing",
        "returning": false
       }
      ],
@@ -2704,9 +2704,9 @@
        "name": "Gabriel Gudmundsson",
        "shortName": "G. Gudmundsson",
        "jersey": "3",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Knock - 75% chance of playing",
        "returning": false
       },
       {
@@ -2768,9 +2768,9 @@
        "name": "Dominic Calvert-Lewin",
        "shortName": "D. Calvert-Lewin",
        "jersey": "9",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Knock - 75% chance of playing",
        "returning": false
       }
      ]
