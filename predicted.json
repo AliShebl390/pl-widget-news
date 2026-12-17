@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T18:28:04Z",
+ "generatedAt": "2026-12-17T22:50:00Z",
  "event": null,
  "matches": {
   "77": {
@@ -1679,14 +1679,14 @@
      ],
      [
       {
-       "espnId": "243576",
-       "name": "Ryan Giles",
-       "shortName": "R. Giles",
-       "jersey": "3",
+       "espnId": "311173",
+       "name": "Brooke Norton-Cuffy",
+       "shortName": "B. Norton-Cuffy",
+       "jersey": "18",
        "doubtful": false,
        "chance": 100,
        "news": "",
-       "returning": true
+       "returning": false
       },
       {
        "espnId": "356212",
@@ -1785,12 +1785,6 @@
      ]
     ],
     "changes": [
-     {
-      "in": "Ryan Giles",
-      "out": "Brooke Norton-Cuffy",
-      "kind": "regular",
-      "reason": "Usual starter (4 of last 5 matches)"
-     },
      {
       "in": "Nobel Mendy",
       "out": "Lucas Herrington",
