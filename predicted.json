@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T16:16:51Z",
+ "generatedAt": "2026-12-18T20:37:46Z",
  "event": null,
  "matches": {
   "77": {
@@ -1862,9 +1862,9 @@
        "name": "Kristoffer Ajer",
        "shortName": "K. Ajer",
        "jersey": "20",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Illness - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
@@ -2132,9 +2132,9 @@
        "name": "Pascal Struijk",
        "shortName": "P. Struijk",
        "jersey": "4",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Unspecified injury - 75% chance of playing",
        "returning": false
       },
       {
