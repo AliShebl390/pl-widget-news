@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T22:50:00Z",
+ "generatedAt": "2026-12-18T16:16:51Z",
  "event": null,
  "matches": {
   "77": {
@@ -328,13 +328,13 @@
        "returning": false
       },
       {
-       "espnId": "204679",
-       "name": "Victor Lindelöf",
-       "shortName": "V. Lindelöf",
-       "jersey": "3",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Hamstring injury - 75% chance of playing",
+       "espnId": "297229",
+       "name": "Matteo Ruggeri",
+       "shortName": "M. Ruggeri",
+       "jersey": "13",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
@@ -421,6 +421,12 @@
       "out": "Alysson",
       "kind": "regular",
       "reason": "Usual starter (4 of last 5 matches)"
+     },
+     {
+      "in": "Matteo Ruggeri",
+      "out": "Victor Lindelöf",
+      "kind": "unavailable",
+      "reason": "Hamstring injury - Expected back 2 Jan"
      }
     ],
     "basedOn": 5
@@ -1297,13 +1303,13 @@
        "returning": false
       },
       {
-       "espnId": "231198",
-       "name": "Tosin Adarabioyo",
-       "shortName": "T. Adarabioyo",
-       "jersey": "4",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Calf injury - 75% chance of playing",
+       "espnId": "290076",
+       "name": "Destiny Udogie",
+       "shortName": "D. Udogie",
+       "jersey": "13",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
@@ -1311,9 +1317,9 @@
        "name": "Jan Paul van Hecke",
        "shortName": "J. van Hecke",
        "jersey": "6",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Illness - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       }
      ],
@@ -1323,9 +1329,9 @@
        "name": "Sandro Tonali",
        "shortName": "S. Tonali",
        "jersey": "16",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Unspecified injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       }
      ],
@@ -1400,6 +1406,12 @@
       "out": "Mohammed Kudus",
       "kind": "regular",
       "reason": "Usual starter (3 of last 5 matches)"
+     },
+     {
+      "in": "Destiny Udogie",
+      "out": "Tosin Adarabioyo",
+      "kind": "unavailable",
+      "reason": "Calf injury - Unknown return date"
      }
     ],
     "basedOn": 5
@@ -1423,12 +1435,12 @@
      ],
      [
       {
-       "espnId": "388605",
-       "name": "Honest Ahanor",
-       "shortName": "H. Ahanor",
-       "jersey": "21",
+       "espnId": "231718",
+       "name": "Axel Disasi",
+       "shortName": "A. Disasi",
+       "jersey": "5",
        "doubtful": false,
-       "chance": null,
+       "chance": 100,
        "news": "",
        "returning": false
       },
@@ -1455,22 +1467,22 @@
      ],
      [
       {
-       "espnId": "300853",
-       "name": "Tyrick Mitchell",
-       "shortName": "T. Mitchell",
-       "jersey": "3",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Knee injury - 75% chance of playing",
+       "espnId": "197399",
+       "name": "Jefferson Lerma",
+       "shortName": "J. Lerma",
+       "jersey": "8",
+       "doubtful": false,
+       "chance": null,
+       "news": "",
        "returning": false
       },
       {
-       "espnId": "282230",
-       "name": "Quinten Timber",
-       "shortName": "Q. Timber",
-       "jersey": "23",
+       "espnId": "273495",
+       "name": "Dwight McNeil",
+       "shortName": "D. McNeil",
+       "jersey": "11",
        "doubtful": false,
-       "chance": 100,
+       "chance": null,
        "news": "",
        "returning": false
       },
@@ -1530,7 +1542,26 @@
       }
      ]
     ],
-    "changes": [],
+    "changes": [
+     {
+      "in": "Axel Disasi",
+      "out": "Honest Ahanor",
+      "kind": "unavailable",
+      "reason": "Hamstring injury - Expected back 6 Jan"
+     },
+     {
+      "in": "Dwight McNeil",
+      "out": "Quinten Timber",
+      "kind": "unavailable",
+      "reason": "Ankle injury - Expected back 2 Jan"
+     },
+     {
+      "in": "Jefferson Lerma",
+      "out": "Tyrick Mitchell",
+      "kind": "unavailable",
+      "reason": "Knee injury - 25% chance of playing"
+     }
+    ],
     "basedOn": 5
    },
    "away": {
@@ -1873,9 +1904,9 @@
        "name": "Yehor Yarmoliuk",
        "shortName": "Y. Yarmoliuk",
        "jersey": "6",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Concussion - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       }
      ],
@@ -1963,13 +1994,13 @@
        "returning": false
       },
       {
-       "espnId": "157892",
-       "name": "Virgil van Dijk",
-       "shortName": "V. van Dijk",
-       "jersey": "4",
-       "doubtful": true,
-       "chance": 50,
-       "news": "Knee injury - 50% chance of playing",
+       "espnId": "226177",
+       "name": "Kostas Tsimikas",
+       "shortName": "K. Tsimikas",
+       "jersey": "21",
+       "doubtful": false,
+       "chance": null,
+       "news": "",
        "returning": false
       },
       {
@@ -2060,7 +2091,14 @@
       }
      ]
     ],
-    "changes": [],
+    "changes": [
+     {
+      "in": "Kostas Tsimikas",
+      "out": "Virgil van Dijk",
+      "kind": "unavailable",
+      "reason": "Knee injury - 25% chance of playing"
+     }
+    ],
     "basedOn": 5
    },
    "away": {
@@ -2226,13 +2264,13 @@
        "returning": false
       },
       {
-       "espnId": "366781",
-       "name": "Patrick Dorgu",
-       "shortName": "P. Dorgu",
-       "jersey": "13",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "espnId": "233937",
+       "name": "Lisandro Martínez",
+       "shortName": "L. Martínez",
+       "jersey": "6",
+       "doubtful": true,
+       "chance": 50,
+       "news": "Unspecified injury - 50% chance of playing",
        "returning": false
       },
       {
@@ -2341,12 +2379,6 @@
       "out": "Amad Diallo",
       "kind": "regular",
       "reason": "Usual starter (3 of last 5 matches)"
-     },
-     {
-      "in": "Patrick Dorgu",
-      "out": "Lisandro Martínez",
-      "kind": "unavailable",
-      "reason": "Unspecified injury - 25% chance of playing"
      }
     ],
     "basedOn": 5
@@ -2568,13 +2600,13 @@
      ],
      [
       {
-       "espnId": "356295",
-       "name": "Chris Rigg",
-       "shortName": "C. Rigg",
-       "jersey": "11",
+       "espnId": "288340",
+       "name": "Enzo Le Fée",
+       "shortName": "E. Le Fée",
+       "jersey": "28",
        "doubtful": true,
-       "chance": 75,
-       "news": "Unspecified injury - 75% chance of playing",
+       "chance": 50,
+       "news": "Knee injury - 50% chance of playing",
        "returning": false
       },
       {
@@ -2635,12 +2667,6 @@
       "out": "Granit Xhaka",
       "kind": "unavailable",
       "reason": "Calf injury - Unknown return date"
-     },
-     {
-      "in": "Chris Rigg",
-      "out": "Enzo Le Fée",
-      "kind": "unavailable",
-      "reason": "Knee injury - Unknown return date"
      }
     ],
     "basedOn": 5
