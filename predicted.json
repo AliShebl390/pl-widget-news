@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T12:32:40Z",
+ "generatedAt": "2026-12-19T17:39:53Z",
  "event": null,
  "matches": {
   "77": {
@@ -1017,10 +1017,10 @@
      ],
      [
       {
-       "espnId": "222396",
-       "name": "Antonee Robinson",
-       "shortName": "A. Robinson",
-       "jersey": "33",
+       "espnId": "196081",
+       "name": "Joachim Andersen",
+       "shortName": "J. Andersen",
+       "jersey": "5",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -1059,12 +1059,12 @@
      ],
      [
       {
-       "espnId": "324164",
-       "name": "Shea Charles",
-       "shortName": "S. Charles",
-       "jersey": "19",
+       "espnId": "190974",
+       "name": "Kenny Tete",
+       "shortName": "K. Tete",
+       "jersey": "2",
        "doubtful": false,
-       "chance": null,
+       "chance": 100,
        "news": "",
        "returning": false
       },
@@ -1126,10 +1126,22 @@
     ],
     "changes": [
      {
+      "in": "Joachim Andersen",
+      "out": "Antonee Robinson",
+      "kind": "unavailable",
+      "reason": "Suspended until 30 Dec"
+     },
+     {
       "in": "César Palacios",
       "out": "Josh King",
       "kind": "unavailable",
       "reason": "Ankle injury - Expected back 16 Jan"
+     },
+     {
+      "in": "Kenny Tete",
+      "out": "Shea Charles",
+      "kind": "unavailable",
+      "reason": "Suspended until 30 Dec"
      },
      {
       "in": "Tom Cairney",
@@ -1595,9 +1607,9 @@
        "name": "Sven Botman",
        "shortName": "S. Botman",
        "jersey": "4",
-       "doubtful": false,
-       "chance": null,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Back injury - 75% chance of playing",
        "returning": false
       },
       {
@@ -1677,10 +1689,10 @@
      ],
      [
       {
-       "espnId": "224077",
-       "name": "Yoane Wissa",
-       "shortName": "Y. Wissa",
-       "jersey": "9",
+       "espnId": "172836",
+       "name": "Jacob Murphy",
+       "shortName": "J. Murphy",
+       "jersey": "23",
        "doubtful": false,
        "chance": null,
        "news": "",
@@ -1688,7 +1700,14 @@
       }
      ]
     ],
-    "changes": [],
+    "changes": [
+     {
+      "in": "Jacob Murphy",
+      "out": "Yoane Wissa",
+      "kind": "unavailable",
+      "reason": "Suspended until 30 Dec"
+     }
+    ],
     "basedOn": 5
    }
   },
@@ -1836,10 +1855,10 @@
     "lineup": [
      [
       {
-       "espnId": "275599",
-       "name": "Caoimhín Kelleher",
-       "shortName": "C. Kelleher",
-       "jersey": "1",
+       "espnId": "311527",
+       "name": "Hákon Valdimarsson",
+       "shortName": "H. Valdimarsson",
+       "jersey": "12",
        "doubtful": false,
        "chance": null,
        "news": "",
@@ -1961,6 +1980,12 @@
       "out": "Mathias Jensen",
       "kind": "regular",
       "reason": "Usual starter (4 of last 5 matches)"
+     },
+     {
+      "in": "Hákon Valdimarsson",
+      "out": "Caoimhín Kelleher",
+      "kind": "unavailable",
+      "reason": "Suspended until 30 Dec"
      }
     ],
     "basedOn": 5
@@ -2468,9 +2493,9 @@
        "name": "Alex Scott",
        "shortName": "A. Scott",
        "jersey": "8",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Head injury - 75% chance of playing",
        "returning": true
       },
       {
@@ -2712,9 +2737,9 @@
        "name": "James Justin",
        "shortName": "J. Justin",
        "jersey": "24",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Knock - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       }
      ],
@@ -2724,9 +2749,9 @@
        "name": "Gabriel Gudmundsson",
        "shortName": "G. Gudmundsson",
        "jersey": "3",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Knock - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
@@ -2740,12 +2765,12 @@
        "returning": false
       },
       {
-       "espnId": "241317",
-       "name": "Ethan Ampadu",
-       "shortName": "E. Ampadu",
-       "jersey": "4",
+       "espnId": "194801",
+       "name": "Harry Wilson",
+       "shortName": "H. Wilson",
+       "jersey": "10",
        "doubtful": false,
-       "chance": null,
+       "chance": 100,
        "news": "",
        "returning": false
       },
@@ -2788,14 +2813,20 @@
        "name": "Dominic Calvert-Lewin",
        "shortName": "D. Calvert-Lewin",
        "jersey": "9",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Knock - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       }
      ]
     ],
     "changes": [
+     {
+      "in": "Harry Wilson",
+      "out": "Ethan Ampadu",
+      "kind": "unavailable",
+      "reason": "Suspended until 29 Dec"
+     },
      {
       "in": "Lukas Nmecha",
       "out": "Noah Okafor",
