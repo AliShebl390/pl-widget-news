@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T17:39:53Z",
+ "generatedAt": "2026-12-19T21:23:25Z",
  "event": null,
  "matches": {
   "77": {
@@ -2039,12 +2039,12 @@
        "returning": false
       },
       {
-       "espnId": "270821",
-       "name": "Ronald Araujo",
-       "shortName": "R. Araujo",
-       "jersey": "33",
+       "espnId": "281119",
+       "name": "Jeremie Frimpong",
+       "shortName": "J. Frimpong",
+       "jersey": "30",
        "doubtful": false,
-       "chance": null,
+       "chance": 100,
        "news": "",
        "returning": false
       }
@@ -2122,6 +2122,12 @@
       "out": "Virgil van Dijk",
       "kind": "unavailable",
       "reason": "Knee injury - 25% chance of playing"
+     },
+     {
+      "in": "Jeremie Frimpong",
+      "out": "Ronald Araujo",
+      "kind": "unavailable",
+      "reason": "Suspended until 30 Dec"
      }
     ],
     "basedOn": 5
