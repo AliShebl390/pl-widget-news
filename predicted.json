@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T20:37:46Z",
+ "generatedAt": "2026-12-19T12:32:40Z",
  "event": null,
  "matches": {
   "77": {
@@ -1659,9 +1659,9 @@
        "name": "Joe Willock",
        "shortName": "J. Willock",
        "jersey": "28",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Illness - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
