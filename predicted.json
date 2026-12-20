@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T18:28:00Z",
+ "generatedAt": "2026-12-20T22:27:24Z",
  "event": null,
  "matches": {
   "77": {
@@ -1471,9 +1471,9 @@
        "name": "Jaydee Canvot",
        "shortName": "J. Canvot",
        "jersey": "6",
-       "doubtful": false,
-       "chance": null,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Illness - 75% chance of playing",
        "returning": false
       }
      ],
