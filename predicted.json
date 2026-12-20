@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T13:24:28Z",
+ "generatedAt": "2026-12-20T18:28:00Z",
  "event": null,
  "matches": {
   "77": {
@@ -56,9 +56,9 @@
        "name": "Leif Davis",
        "shortName": "L. Davis",
        "jersey": "3",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Unspecified injury - 75% chance of playing",
        "returning": false
       },
       {
@@ -160,12 +160,12 @@
      ],
      [
       {
-       "espnId": "206227",
-       "name": "Ola Aina",
-       "shortName": "O. Aina",
-       "jersey": "34",
+       "espnId": "338894",
+       "name": "Murillo",
+       "shortName": "Murillo",
+       "jersey": "5",
        "doubtful": false,
-       "chance": null,
+       "chance": 100,
        "news": "",
        "returning": false
       },
@@ -212,12 +212,12 @@
        "returning": false
       },
       {
-       "espnId": "261419",
-       "name": "Callum Hudson-Odoi",
-       "shortName": "C. Hudson-Odoi",
-       "jersey": "7",
+       "espnId": "206227",
+       "name": "Ola Aina",
+       "shortName": "O. Aina",
+       "jersey": "34",
        "doubtful": false,
-       "chance": 100,
+       "chance": null,
        "news": "",
        "returning": false
       },
@@ -276,12 +276,6 @@
      },
      {
       "in": "Ola Aina",
-      "out": "Murillo",
-      "kind": "unavailable",
-      "reason": "Suspended until 27 Dec"
-     },
-     {
-      "in": "Callum Hudson-Odoi",
       "out": "James McAtee",
       "kind": "unavailable",
       "reason": "Hamstring injury - Expected back 2 Jan"
@@ -796,12 +790,12 @@
      ],
      [
       {
-       "espnId": "276220",
-       "name": "James Garner",
-       "shortName": "J. Garner",
-       "jersey": "37",
+       "espnId": "368864",
+       "name": "Tyrique George",
+       "shortName": "T. George",
+       "jersey": "19",
        "doubtful": false,
-       "chance": 100,
+       "chance": null,
        "news": "",
        "returning": false
       },
@@ -867,6 +861,12 @@
       "out": "Merlin Röhl",
       "kind": "regular",
       "reason": "Usual starter (4 of last 5 matches)"
+     },
+     {
+      "in": "Tyrique George",
+      "out": "James Garner",
+      "kind": "unavailable",
+      "reason": "Suspended until 29 Dec"
      }
     ],
     "basedOn": 5
@@ -2667,9 +2667,9 @@
        "name": "Brian Brobbey",
        "shortName": "B. Brobbey",
        "jersey": "9",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Hamstring injury - 75% chance of playing",
        "returning": true
       }
      ]
