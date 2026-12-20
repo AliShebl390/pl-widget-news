@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T21:23:25Z",
+ "generatedAt": "2026-12-20T13:24:28Z",
  "event": null,
  "matches": {
   "77": {
@@ -2163,9 +2163,9 @@
        "name": "Pascal Struijk",
        "shortName": "P. Struijk",
        "jersey": "4",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Unspecified injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
@@ -2613,9 +2613,9 @@
        "name": "Noah Sadiki",
        "shortName": "N. Sadiki",
        "jersey": "27",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Calf injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
