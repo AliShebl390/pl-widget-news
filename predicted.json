@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T19:02:35Z",
+ "generatedAt": "2026-12-22T01:29:06Z",
  "event": null,
  "matches": {
   "77": {
@@ -344,10 +344,10 @@
      ],
      [
       {
-       "espnId": "301524",
-       "name": "João Gomes",
-       "shortName": "J. Gomes",
-       "jersey": "35",
+       "espnId": "152469",
+       "name": "Ross Barkley",
+       "shortName": "R. Barkley",
+       "jersey": "6",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -421,6 +421,12 @@
       "out": "Victor Lindelöf",
       "kind": "unavailable",
       "reason": "Hamstring injury - Expected back 2 Jan"
+     },
+     {
+      "in": "Ross Barkley",
+      "out": "João Gomes",
+      "kind": "unavailable",
+      "reason": "Suspended until 2 Jan"
      }
     ],
     "basedOn": 5
@@ -1171,22 +1177,22 @@
      ],
      [
       {
-       "espnId": "270190",
-       "name": "Wesley Fofana",
-       "shortName": "W. Fofana",
-       "jersey": "3",
+       "espnId": "308947",
+       "name": "Malo Gusto",
+       "shortName": "M. Gusto",
+       "jersey": "27",
        "doubtful": false,
        "chance": 100,
        "news": "",
        "returning": false
       },
       {
-       "espnId": "296410",
-       "name": "Levi Colwill",
-       "shortName": "L. Colwill",
-       "jersey": "6",
+       "espnId": "270190",
+       "name": "Wesley Fofana",
+       "shortName": "W. Fofana",
+       "jersey": "3",
        "doubtful": false,
-       "chance": null,
+       "chance": 100,
        "news": "",
        "returning": false
       },
@@ -1281,6 +1287,12 @@
     "changes": [
      {
       "in": "Wesley Fofana",
+      "out": "Levi Colwill",
+      "kind": "unavailable",
+      "reason": "Suspended until 30 Dec"
+     },
+     {
+      "in": "Malo Gusto",
       "out": "Jorrel Hato",
       "kind": "unavailable",
       "reason": "Back injury - Unknown return date"
