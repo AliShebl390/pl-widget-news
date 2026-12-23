@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T17:22:40Z",
+ "generatedAt": "2026-12-23T23:01:21Z",
  "event": null,
  "matches": {
   "77": {
@@ -1477,21 +1477,21 @@
        "name": "Jaydee Canvot",
        "shortName": "J. Canvot",
        "jersey": "6",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Illness - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       }
      ],
      [
       {
-       "espnId": "197399",
-       "name": "Jefferson Lerma",
-       "shortName": "J. Lerma",
-       "jersey": "8",
-       "doubtful": false,
-       "chance": null,
-       "news": "",
+       "espnId": "300853",
+       "name": "Tyrick Mitchell",
+       "shortName": "T. Mitchell",
+       "jersey": "3",
+       "doubtful": true,
+       "chance": 50,
+       "news": "Knee injury - 50% chance of playing",
        "returning": false
       },
       {
@@ -1553,9 +1553,9 @@
        "name": "Jørgen Strand Larsen",
        "shortName": "J. Larsen",
        "jersey": "22",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Ankle injury - 75% chance of playing",
        "returning": false
       }
      ]
@@ -1572,12 +1572,6 @@
       "out": "Quinten Timber",
       "kind": "unavailable",
       "reason": "Ankle injury - Expected back 2 Jan"
-     },
-     {
-      "in": "Jefferson Lerma",
-      "out": "Tyrick Mitchell",
-      "kind": "unavailable",
-      "reason": "Knee injury - 25% chance of playing"
      }
     ],
     "basedOn": 5
@@ -1613,9 +1607,9 @@
        "name": "Sven Botman",
        "shortName": "S. Botman",
        "jersey": "4",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Back injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
