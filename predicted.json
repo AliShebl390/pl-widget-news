@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T01:29:06Z",
+ "generatedAt": "2026-12-23T17:22:40Z",
  "event": null,
  "matches": {
   "77": {
@@ -212,13 +212,13 @@
        "returning": false
       },
       {
-       "espnId": "206227",
-       "name": "Ola Aina",
-       "shortName": "O. Aina",
-       "jersey": "34",
-       "doubtful": false,
-       "chance": null,
-       "news": "",
+       "espnId": "298518",
+       "name": "James McAtee",
+       "shortName": "J. McAtee",
+       "jersey": "24",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Hamstring injury - 75% chance of playing",
        "returning": false
       },
       {
@@ -273,12 +273,6 @@
       "out": "Nicolás Domínguez",
       "kind": "regular",
       "reason": "Usual starter (4 of last 5 matches)"
-     },
-     {
-      "in": "Ola Aina",
-      "out": "James McAtee",
-      "kind": "unavailable",
-      "reason": "Hamstring injury - Expected back 2 Jan"
      }
     ],
     "basedOn": 5
@@ -732,7 +726,7 @@
       "in": "Eberechi Eze",
       "out": "Bukayo Saka",
       "kind": "unavailable",
-      "reason": "Thigh injury - Expected back 27 Dec"
+      "reason": "Thigh injury - Expected back 30 Dec"
      }
     ],
     "basedOn": 5
@@ -974,9 +968,9 @@
        "name": "Jack Rudoni",
        "shortName": "J. Rudoni",
        "jersey": "5",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Shoulder injury - 75% chance of playing",
        "returning": false
       },
       {
@@ -1435,7 +1429,7 @@
       "in": "Destiny Udogie",
       "out": "Tosin Adarabioyo",
       "kind": "unavailable",
-      "reason": "Calf injury - Unknown return date"
+      "reason": "Calf injury - Expected back 6 Jan"
      }
     ],
     "basedOn": 5
@@ -1741,14 +1735,14 @@
      ],
      [
       {
-       "espnId": "311173",
-       "name": "Brooke Norton-Cuffy",
-       "shortName": "B. Norton-Cuffy",
-       "jersey": "18",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
-       "returning": false
+       "espnId": "243576",
+       "name": "Ryan Giles",
+       "shortName": "R. Giles",
+       "jersey": "3",
+       "doubtful": true,
+       "chance": 50,
+       "news": "Calf injury - 50% chance of playing",
+       "returning": true
       },
       {
        "espnId": "356212",
@@ -1781,12 +1775,12 @@
        "returning": false
       },
       {
-       "espnId": "231826",
-       "name": "Lewie Coyle",
-       "shortName": "L. Coyle",
-       "jersey": "2",
+       "espnId": "392320",
+       "name": "Lucas Herrington",
+       "shortName": "L. Herrington",
+       "jersey": "22",
        "doubtful": false,
-       "chance": 100,
+       "chance": null,
        "news": "",
        "returning": false
       }
@@ -1835,18 +1829,24 @@
      ],
      [
       {
-       "espnId": "392320",
-       "name": "Lucas Herrington",
-       "shortName": "L. Herrington",
-       "jersey": "22",
+       "espnId": "311173",
+       "name": "Brooke Norton-Cuffy",
+       "shortName": "B. Norton-Cuffy",
+       "jersey": "18",
        "doubtful": false,
-       "chance": null,
+       "chance": 100,
        "news": "",
        "returning": false
       }
      ]
     ],
     "changes": [
+     {
+      "in": "Ryan Giles",
+      "out": "Brooke Norton-Cuffy",
+      "kind": "regular",
+      "reason": "Usual starter (4 of last 5 matches)"
+     },
      {
       "in": "Nobel Mendy",
       "out": "Lucas Herrington",
@@ -1855,6 +1855,12 @@
      },
      {
       "in": "Lucas Herrington",
+      "out": "Lewie Coyle",
+      "kind": "unavailable",
+      "reason": "Concussion - Expected back 29 Dec"
+     },
+     {
+      "in": "Brooke Norton-Cuffy",
       "out": "Oliver McBurnie",
       "kind": "unavailable",
       "reason": "Thigh injury - Unknown return date"
@@ -2511,9 +2517,9 @@
        "name": "Alex Scott",
        "shortName": "A. Scott",
        "jersey": "8",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Head injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": true
       },
       {
@@ -2675,14 +2681,14 @@
      ],
      [
       {
-       "espnId": "282229",
-       "name": "Brian Brobbey",
-       "shortName": "B. Brobbey",
-       "jersey": "9",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Hamstring injury - 75% chance of playing",
-       "returning": true
+       "espnId": "387460",
+       "name": "Tymur Tutierov",
+       "shortName": "T. Tutierov",
+       "jersey": "57",
+       "doubtful": false,
+       "chance": null,
+       "news": "",
+       "returning": false
       }
      ]
     ],
@@ -2698,12 +2704,6 @@
       "out": "Trai Hume",
       "kind": "regular",
       "reason": "Usual starter (4 of last 5 matches)"
-     },
-     {
-      "in": "Brian Brobbey",
-      "out": "Tymur Tutierov",
-      "kind": "regular",
-      "reason": "Usual starter (3 of last 5 matches)"
      },
      {
       "in": "Trai Hume",
@@ -2767,9 +2767,9 @@
        "name": "Gabriel Gudmundsson",
        "shortName": "G. Gudmundsson",
        "jersey": "3",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 50,
+       "news": "Groin injury - 50% chance of playing",
        "returning": false
       },
       {
@@ -2805,13 +2805,13 @@
      ],
      [
       {
-       "espnId": "258956",
-       "name": "Lukas Nmecha",
-       "shortName": "L. Nmecha",
-       "jersey": "14",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "espnId": "270641",
+       "name": "Noah Okafor",
+       "shortName": "N. Okafor",
+       "jersey": "19",
+       "doubtful": true,
+       "chance": 50,
+       "news": "Thigh injury - 50% chance of playing",
        "returning": false
       },
       {
@@ -2819,9 +2819,9 @@
        "name": "Anton Stach",
        "shortName": "A. Stach",
        "jersey": "18",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 50,
+       "news": "Knock - 50% chance of playing",
        "returning": false
       }
      ],
@@ -2844,12 +2844,6 @@
       "out": "Ethan Ampadu",
       "kind": "unavailable",
       "reason": "Suspended until 29 Dec"
-     },
-     {
-      "in": "Lukas Nmecha",
-      "out": "Noah Okafor",
-      "kind": "unavailable",
-      "reason": "Thigh injury - Expected back 1 Jan"
      }
     ],
     "basedOn": 5
