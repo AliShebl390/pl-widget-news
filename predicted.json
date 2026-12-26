@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T18:09:05Z",
+ "generatedAt": "2026-12-26T21:55:04Z",
  "event": null,
  "matches": {
   "77": {
@@ -120,9 +120,9 @@
        "name": "Emersonn",
        "shortName": "Emersonn",
        "jersey": "19",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Unspecified injury - 75% chance of playing",
        "returning": false
       }
      ]
@@ -1725,9 +1725,9 @@
        "name": "Nobel Mendy",
        "shortName": "N. Mendy",
        "jersey": "32",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Thigh injury - 75% chance of playing",
        "returning": true
       },
       {
@@ -1805,10 +1805,10 @@
      ],
      [
       {
-       "espnId": "311173",
-       "name": "Brooke Norton-Cuffy",
-       "shortName": "B. Norton-Cuffy",
-       "jersey": "18",
+       "espnId": "277531",
+       "name": "Joe Gelhardt",
+       "shortName": "J. Gelhardt",
+       "jersey": "11",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -1836,7 +1836,7 @@
       "reason": "Concussion - Expected back 29 Dec"
      },
      {
-      "in": "Brooke Norton-Cuffy",
+      "in": "Joe Gelhardt",
       "out": "Oliver McBurnie",
       "kind": "unavailable",
       "reason": "Thigh injury - Unknown return date"
@@ -1997,13 +1997,13 @@
      ],
      [
       {
-       "espnId": "323110",
-       "name": "Milos Kerkez",
-       "shortName": "M. Kerkez",
-       "jersey": "6",
-       "doubtful": false,
-       "chance": null,
-       "news": "",
+       "espnId": "249524",
+       "name": "Cody Gakpo",
+       "shortName": "C. Gakpo",
+       "jersey": "18",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Unspecified injury - 75% chance of playing",
        "returning": false
       },
       {
@@ -2027,10 +2027,10 @@
        "returning": false
       },
       {
-       "espnId": "281119",
-       "name": "Jeremie Frimpong",
-       "shortName": "J. Frimpong",
-       "jersey": "30",
+       "espnId": "270821",
+       "name": "Ronald Araujo",
+       "shortName": "R. Araujo",
+       "jersey": "33",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -2112,10 +2112,10 @@
       "reason": "Knee injury - 25% chance of playing"
      },
      {
-      "in": "Jeremie Frimpong",
-      "out": "Ronald Araujo",
+      "in": "Cody Gakpo",
+      "out": "Milos Kerkez",
       "kind": "unavailable",
-      "reason": "Suspended until 30 Dec"
+      "reason": "Suspended until 2 Jan"
      }
     ],
     "basedOn": 5
@@ -2613,13 +2613,13 @@
        "returning": false
       },
       {
-       "espnId": "290207",
-       "name": "Trai Hume",
-       "shortName": "T. Hume",
-       "jersey": "32",
-       "doubtful": false,
-       "chance": null,
-       "news": "",
+       "espnId": "215401",
+       "name": "Omar Alderete",
+       "shortName": "O. Alderete",
+       "jersey": "15",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Illness - 75% chance of playing",
        "returning": false
       }
      ],
@@ -2645,14 +2645,14 @@
        "returning": false
       },
       {
-       "espnId": "166473",
-       "name": "Thomas Meunier",
-       "shortName": "T. Meunier",
-       "jersey": "12",
+       "espnId": "290207",
+       "name": "Trai Hume",
+       "shortName": "T. Hume",
+       "jersey": "32",
        "doubtful": false,
-       "chance": 100,
+       "chance": null,
        "news": "",
-       "returning": true
+       "returning": false
       }
      ],
      [
@@ -2670,19 +2670,13 @@
     ],
     "changes": [
      {
-      "in": "Thomas Meunier",
-      "out": "Trai Hume",
-      "kind": "regular",
-      "reason": "Usual starter (4 of last 5 matches)"
-     },
-     {
       "in": "Danny Ballard",
       "out": "Omar Alderete",
       "kind": "regular",
       "reason": "Usual starter (3 of last 5 matches)"
      },
      {
-      "in": "Trai Hume",
+      "in": "Omar Alderete",
       "out": "Granit Xhaka",
       "kind": "unavailable",
       "reason": "Calf injury - Unknown return date"
