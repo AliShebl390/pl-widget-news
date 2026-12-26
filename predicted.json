@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T23:29:12Z",
+ "generatedAt": "2026-12-26T13:13:15Z",
  "event": null,
  "matches": {
   "77": {
@@ -2803,9 +2803,9 @@
        "name": "Noah Okafor",
        "shortName": "N. Okafor",
        "jersey": "19",
-       "doubtful": true,
-       "chance": 50,
-       "news": "Thigh injury - 50% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
