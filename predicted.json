@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T13:13:15Z",
+ "generatedAt": "2026-12-26T18:09:05Z",
  "event": null,
  "matches": {
   "77": {
@@ -790,12 +790,12 @@
      ],
      [
       {
-       "espnId": "368864",
-       "name": "Tyrique George",
-       "shortName": "T. George",
-       "jersey": "19",
+       "espnId": "276220",
+       "name": "James Garner",
+       "shortName": "J. Garner",
+       "jersey": "37",
        "doubtful": false,
-       "chance": null,
+       "chance": 100,
        "news": "",
        "returning": false
       },
@@ -861,12 +861,6 @@
       "out": "Merlin Röhl",
       "kind": "regular",
       "reason": "Usual starter (4 of last 5 matches)"
-     },
-     {
-      "in": "Tyrique George",
-      "out": "James Garner",
-      "kind": "unavailable",
-      "reason": "Suspended until 29 Dec"
      }
     ],
     "basedOn": 5
@@ -1017,10 +1011,10 @@
      ],
      [
       {
-       "espnId": "196081",
-       "name": "Joachim Andersen",
-       "shortName": "J. Andersen",
-       "jersey": "5",
+       "espnId": "222396",
+       "name": "Antonee Robinson",
+       "shortName": "A. Robinson",
+       "jersey": "33",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -1059,10 +1053,10 @@
      ],
      [
       {
-       "espnId": "190974",
-       "name": "Kenny Tete",
-       "shortName": "K. Tete",
-       "jersey": "2",
+       "espnId": "324164",
+       "name": "Shea Charles",
+       "shortName": "S. Charles",
+       "jersey": "19",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -1126,22 +1120,10 @@
     ],
     "changes": [
      {
-      "in": "Joachim Andersen",
-      "out": "Antonee Robinson",
-      "kind": "unavailable",
-      "reason": "Suspended until 30 Dec"
-     },
-     {
       "in": "César Palacios",
       "out": "Josh King",
       "kind": "unavailable",
       "reason": "Ankle injury - Expected back 16 Jan"
-     },
-     {
-      "in": "Kenny Tete",
-      "out": "Shea Charles",
-      "kind": "unavailable",
-      "reason": "Suspended until 30 Dec"
      },
      {
       "in": "Tom Cairney",
@@ -1867,12 +1849,12 @@
     "lineup": [
      [
       {
-       "espnId": "311527",
-       "name": "Hákon Valdimarsson",
-       "shortName": "H. Valdimarsson",
-       "jersey": "12",
+       "espnId": "275599",
+       "name": "Caoimhín Kelleher",
+       "shortName": "C. Kelleher",
+       "jersey": "1",
        "doubtful": false,
-       "chance": null,
+       "chance": 100,
        "news": "",
        "returning": false
       }
@@ -1992,12 +1974,6 @@
       "out": "Mathias Jensen",
       "kind": "regular",
       "reason": "Usual starter (4 of last 5 matches)"
-     },
-     {
-      "in": "Hákon Valdimarsson",
-      "out": "Caoimhín Kelleher",
-      "kind": "unavailable",
-      "reason": "Suspended until 30 Dec"
      }
     ],
     "basedOn": 5
@@ -2089,9 +2065,9 @@
        "name": "Bradley Barcola",
        "shortName": "B. Barcola",
        "jersey": "29",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Unspecified injury - 75% chance of playing",
        "returning": false
       },
       {
@@ -2443,12 +2419,12 @@
      ],
      [
       {
-       "espnId": "305684",
-       "name": "Adrien Truffert",
-       "shortName": "A. Truffert",
-       "jersey": "3",
+       "espnId": "245916",
+       "name": "Justin Kluivert",
+       "shortName": "J. Kluivert",
+       "jersey": "19",
        "doubtful": false,
-       "chance": null,
+       "chance": 100,
        "news": "",
        "returning": false
       },
@@ -2556,6 +2532,12 @@
       "out": "Lewis Cook",
       "kind": "regular",
       "reason": "Usual starter (3 of last 5 matches)"
+     },
+     {
+      "in": "Justin Kluivert",
+      "out": "Adrien Truffert",
+      "kind": "unavailable",
+      "reason": "Suspended until 2 Jan"
      }
     ],
     "basedOn": 5
@@ -2589,14 +2571,14 @@
        "returning": false
       },
       {
-       "espnId": "215401",
-       "name": "Omar Alderete",
-       "shortName": "O. Alderete",
-       "jersey": "15",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Illness - 75% chance of playing",
-       "returning": false
+       "espnId": "282645",
+       "name": "Danny Ballard",
+       "shortName": "D. Ballard",
+       "jersey": "5",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
+       "returning": true
       },
       {
        "espnId": "250543",
@@ -2653,14 +2635,14 @@
        "returning": false
       },
       {
-       "espnId": "318090",
-       "name": "Nilson Angulo",
-       "shortName": "N. Angulo",
-       "jersey": "10",
-       "doubtful": false,
-       "chance": null,
-       "news": "",
-       "returning": true
+       "espnId": "356295",
+       "name": "Chris Rigg",
+       "shortName": "C. Rigg",
+       "jersey": "11",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Unspecified injury - 75% chance of playing",
+       "returning": false
       },
       {
        "espnId": "166473",
@@ -2688,16 +2670,16 @@
     ],
     "changes": [
      {
-      "in": "Nilson Angulo",
-      "out": "Chris Rigg",
-      "kind": "regular",
-      "reason": "Usual starter (4 of last 5 matches)"
-     },
-     {
       "in": "Thomas Meunier",
       "out": "Trai Hume",
       "kind": "regular",
       "reason": "Usual starter (4 of last 5 matches)"
+     },
+     {
+      "in": "Danny Ballard",
+      "out": "Omar Alderete",
+      "kind": "regular",
+      "reason": "Usual starter (3 of last 5 matches)"
      },
      {
       "in": "Trai Hume",
@@ -2777,10 +2759,10 @@
        "returning": false
       },
       {
-       "espnId": "194801",
-       "name": "Harry Wilson",
-       "shortName": "H. Wilson",
-       "jersey": "10",
+       "espnId": "241317",
+       "name": "Ethan Ampadu",
+       "shortName": "E. Ampadu",
+       "jersey": "4",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -2832,14 +2814,7 @@
       }
      ]
     ],
-    "changes": [
-     {
-      "in": "Harry Wilson",
-      "out": "Ethan Ampadu",
-      "kind": "unavailable",
-      "reason": "Suspended until 29 Dec"
-     }
-    ],
+    "changes": [],
     "basedOn": 5
    }
   }
