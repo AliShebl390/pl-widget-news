@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T16:15:01Z",
+ "generatedAt": "2026-12-27T20:45:41Z",
  "event": null,
  "matches": {
   "77": {
@@ -1268,7 +1268,7 @@
        "jersey": "9",
        "doubtful": true,
        "chance": 75,
-       "news": "Unspecified injury - 75% chance of playing",
+       "news": "Knee injury - 75% chance of playing",
        "returning": false
       }
      ]
@@ -1478,9 +1478,9 @@
        "name": "Tyrick Mitchell",
        "shortName": "T. Mitchell",
        "jersey": "3",
-       "doubtful": true,
-       "chance": 50,
-       "news": "Knee injury - 50% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
@@ -1542,9 +1542,9 @@
        "name": "Jørgen Strand Larsen",
        "shortName": "J. Larsen",
        "jersey": "22",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Ankle injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       }
      ]
