@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T01:33:21Z",
+ "generatedAt": "2026-12-27T08:53:44Z",
  "event": null,
  "matches": {
   "77": {
@@ -1605,9 +1605,9 @@
        "name": "Malick Thiaw",
        "shortName": "M. Thiaw",
        "jersey": "12",
-       "doubtful": false,
-       "chance": null,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Head injury - 75% chance of playing",
        "returning": false
       },
       {
