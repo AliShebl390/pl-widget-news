@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T08:53:44Z",
+ "generatedAt": "2026-12-27T16:15:01Z",
  "event": null,
  "matches": {
   "77": {
@@ -216,9 +216,9 @@
        "name": "James McAtee",
        "shortName": "J. McAtee",
        "jersey": "24",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Hamstring injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
@@ -942,10 +942,10 @@
        "returning": false
       },
       {
-       "espnId": "387659",
-       "name": "Caleb Yirenkyi",
-       "shortName": "C. Yirenkyi",
-       "jersey": "8",
+       "espnId": "258491",
+       "name": "Frank Onyeka",
+       "shortName": "F. Onyeka",
+       "jersey": "16",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -968,9 +968,9 @@
        "name": "Jack Rudoni",
        "shortName": "J. Rudoni",
        "jersey": "5",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Shoulder injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
@@ -997,7 +997,14 @@
       }
      ]
     ],
-    "changes": [],
+    "changes": [
+     {
+      "in": "Frank Onyeka",
+      "out": "Caleb Yirenkyi",
+      "kind": "unavailable",
+      "reason": "Suspended until 2 Jan"
+     }
+    ],
     "basedOn": 5
    },
    "away": {
@@ -1159,20 +1166,20 @@
      ],
      [
       {
-       "espnId": "308947",
-       "name": "Malo Gusto",
-       "shortName": "M. Gusto",
-       "jersey": "27",
+       "espnId": "270190",
+       "name": "Wesley Fofana",
+       "shortName": "W. Fofana",
+       "jersey": "3",
        "doubtful": false,
        "chance": 100,
        "news": "",
        "returning": false
       },
       {
-       "espnId": "270190",
-       "name": "Wesley Fofana",
-       "shortName": "W. Fofana",
-       "jersey": "3",
+       "espnId": "296410",
+       "name": "Levi Colwill",
+       "shortName": "L. Colwill",
+       "jersey": "6",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -1259,9 +1266,9 @@
        "name": "João Pedro",
        "shortName": "João Pedro",
        "jersey": "9",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Unspecified injury - 75% chance of playing",
        "returning": false
       }
      ]
@@ -1269,12 +1276,6 @@
     "changes": [
      {
       "in": "Wesley Fofana",
-      "out": "Levi Colwill",
-      "kind": "unavailable",
-      "reason": "Suspended until 30 Dec"
-     },
-     {
-      "in": "Malo Gusto",
       "out": "Jorrel Hato",
       "kind": "unavailable",
       "reason": "Back injury - Unknown return date"
