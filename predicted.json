@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T21:55:04Z",
+ "generatedAt": "2026-12-27T01:33:21Z",
  "event": null,
  "matches": {
   "77": {
@@ -812,12 +812,12 @@
      ],
      [
       {
-       "espnId": "172850",
-       "name": "Jack Grealish",
-       "shortName": "J. Grealish",
-       "jersey": "10",
+       "espnId": "368864",
+       "name": "Tyrique George",
+       "shortName": "T. George",
+       "jersey": "19",
        "doubtful": false,
-       "chance": 100,
+       "chance": null,
        "news": "",
        "returning": false
       },
@@ -861,6 +861,12 @@
       "out": "Merlin Röhl",
       "kind": "regular",
       "reason": "Usual starter (4 of last 5 matches)"
+     },
+     {
+      "in": "Tyrique George",
+      "out": "Jack Grealish",
+      "kind": "unavailable",
+      "reason": "Ineligible to face parent club - Expected back 1 Jan"
      }
     ],
     "basedOn": 5
@@ -1671,25 +1677,18 @@
      ],
      [
       {
-       "espnId": "172836",
-       "name": "Jacob Murphy",
-       "shortName": "J. Murphy",
-       "jersey": "23",
+       "espnId": "224077",
+       "name": "Yoane Wissa",
+       "shortName": "Y. Wissa",
+       "jersey": "9",
        "doubtful": false,
-       "chance": null,
+       "chance": 100,
        "news": "",
        "returning": false
       }
      ]
     ],
-    "changes": [
-     {
-      "in": "Jacob Murphy",
-      "out": "Yoane Wissa",
-      "kind": "unavailable",
-      "reason": "Suspended until 30 Dec"
-     }
-    ],
+    "changes": [],
     "basedOn": 5
    }
   },
