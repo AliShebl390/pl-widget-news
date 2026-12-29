@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T19:11:19Z",
+ "generatedAt": "2026-12-29T18:52:43Z",
  "event": null,
  "matches": {
   "77": {
@@ -120,9 +120,9 @@
        "name": "Emersonn",
        "shortName": "Emersonn",
        "jersey": "19",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Unspecified injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       }
      ]
@@ -316,13 +316,13 @@
        "returning": false
       },
       {
-       "espnId": "297229",
-       "name": "Matteo Ruggeri",
-       "shortName": "M. Ruggeri",
-       "jersey": "13",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "espnId": "204679",
+       "name": "Victor Lindelöf",
+       "shortName": "V. Lindelöf",
+       "jersey": "3",
+       "doubtful": true,
+       "chance": 50,
+       "news": "Hamstring injury - 50% chance of playing",
        "returning": false
       },
       {
@@ -409,12 +409,6 @@
       "out": "Alysson",
       "kind": "regular",
       "reason": "Usual starter (4 of last 5 matches)"
-     },
-     {
-      "in": "Matteo Ruggeri",
-      "out": "Victor Lindelöf",
-      "kind": "unavailable",
-      "reason": "Hamstring injury - Expected back 2 Jan"
      },
      {
       "in": "Ross Barkley",
@@ -1833,7 +1827,7 @@
       "in": "Lucas Herrington",
       "out": "Lewie Coyle",
       "kind": "unavailable",
-      "reason": "Concussion - 25% chance of playing"
+      "reason": "Concussion - Expected back 2 Jan"
      },
      {
       "in": "Joe Gelhardt",
@@ -1997,16 +1991,6 @@
      ],
      [
       {
-       "espnId": "249524",
-       "name": "Cody Gakpo",
-       "shortName": "C. Gakpo",
-       "jersey": "18",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Unspecified injury - 75% chance of playing",
-       "returning": false
-      },
-      {
        "espnId": "226177",
        "name": "Kostas Tsimikas",
        "shortName": "K. Tsimikas",
@@ -2014,6 +1998,16 @@
        "doubtful": false,
        "chance": null,
        "news": "",
+       "returning": false
+      },
+      {
+       "espnId": "157892",
+       "name": "Virgil van Dijk",
+       "shortName": "V. van Dijk",
+       "jersey": "4",
+       "doubtful": true,
+       "chance": 50,
+       "news": "Knee injury - 50% chance of playing",
        "returning": false
       },
       {
@@ -2107,12 +2101,6 @@
     "changes": [
      {
       "in": "Kostas Tsimikas",
-      "out": "Virgil van Dijk",
-      "kind": "unavailable",
-      "reason": "Knee injury - 25% chance of playing"
-     },
-     {
-      "in": "Cody Gakpo",
       "out": "Milos Kerkez",
       "kind": "unavailable",
       "reason": "Suspended until 2 Jan"
@@ -2288,8 +2276,8 @@
        "shortName": "L. Martínez",
        "jersey": "6",
        "doubtful": true,
-       "chance": 50,
-       "news": "Unspecified injury - 50% chance of playing",
+       "chance": 75,
+       "news": "Unspecified injury - 75% chance of playing",
        "returning": false
       },
       {
@@ -2640,8 +2628,8 @@
        "shortName": "C. Rigg",
        "jersey": "11",
        "doubtful": true,
-       "chance": 75,
-       "news": "Unspecified injury - 75% chance of playing",
+       "chance": 50,
+       "news": "Unspecified injury - 50% chance of playing",
        "returning": false
       },
       {
