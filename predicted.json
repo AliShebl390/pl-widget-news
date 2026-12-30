@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T18:52:43Z",
+ "generatedAt": "2026-12-30T00:43:21Z",
  "event": null,
  "matches": {
   "77": {
@@ -806,12 +806,12 @@
      ],
      [
       {
-       "espnId": "368864",
-       "name": "Tyrique George",
-       "shortName": "T. George",
-       "jersey": "19",
+       "espnId": "172850",
+       "name": "Jack Grealish",
+       "shortName": "J. Grealish",
+       "jersey": "10",
        "doubtful": false,
-       "chance": null,
+       "chance": 100,
        "news": "",
        "returning": false
       },
@@ -855,12 +855,6 @@
       "out": "Merlin Röhl",
       "kind": "regular",
       "reason": "Usual starter (4 of last 5 matches)"
-     },
-     {
-      "in": "Tyrique George",
-      "out": "Jack Grealish",
-      "kind": "unavailable",
-      "reason": "Ineligible to face parent club - Expected back 1 Jan"
      }
     ],
     "basedOn": 5
@@ -1330,9 +1324,9 @@
        "name": "Sandro Tonali",
        "shortName": "S. Tonali",
        "jersey": "16",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Illness - 75% chance of playing",
        "returning": false
       }
      ],
@@ -1380,10 +1374,10 @@
      ],
      [
       {
-       "espnId": "303745",
-       "name": "Omar Marmoush",
-       "shortName": "O. Marmoush",
-       "jersey": "22",
+       "espnId": "325042",
+       "name": "Mathys Tel",
+       "shortName": "M. Tel",
+       "jersey": "11",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -1413,6 +1407,12 @@
       "out": "Tosin Adarabioyo",
       "kind": "unavailable",
       "reason": "Calf injury - Expected back 6 Jan"
+     },
+     {
+      "in": "Mathys Tel",
+      "out": "Omar Marmoush",
+      "kind": "unavailable",
+      "reason": "Ineligible to face parent club - Expected back 6 Jan"
      }
     ],
     "basedOn": 5
@@ -1709,9 +1709,9 @@
        "name": "Ryan Giles",
        "shortName": "R. Giles",
        "jersey": "3",
-       "doubtful": true,
-       "chance": 50,
-       "news": "Calf injury - 50% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": true
       },
       {
@@ -1799,10 +1799,10 @@
      ],
      [
       {
-       "espnId": "277531",
-       "name": "Joe Gelhardt",
-       "shortName": "J. Gelhardt",
-       "jersey": "11",
+       "espnId": "311173",
+       "name": "Brooke Norton-Cuffy",
+       "shortName": "B. Norton-Cuffy",
+       "jersey": "18",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -1830,7 +1830,7 @@
       "reason": "Concussion - Expected back 2 Jan"
      },
      {
-      "in": "Joe Gelhardt",
+      "in": "Brooke Norton-Cuffy",
       "out": "Oliver McBurnie",
       "kind": "unavailable",
       "reason": "Thigh injury - Unknown return date"
@@ -2129,9 +2129,9 @@
        "name": "Olivier Boscagli",
        "shortName": "O. Boscagli",
        "jersey": "21",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Unspecified injury - 75% chance of playing",
        "returning": false
       },
       {
@@ -2725,9 +2725,9 @@
        "name": "Gabriel Gudmundsson",
        "shortName": "G. Gudmundsson",
        "jersey": "3",
-       "doubtful": true,
-       "chance": 50,
-       "news": "Groin injury - 50% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
@@ -2777,9 +2777,9 @@
        "name": "Anton Stach",
        "shortName": "A. Stach",
        "jersey": "18",
-       "doubtful": true,
-       "chance": 50,
-       "news": "Knock - 50% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       }
      ],
