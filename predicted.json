@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T00:43:21Z",
+ "generatedAt": "2026-12-30T22:09:44Z",
  "event": null,
  "matches": {
   "77": {
@@ -86,9 +86,9 @@
        "name": "Sasa Lukic",
        "shortName": "S. Lukic",
        "jersey": "23",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Unspecified injury - 75% chance of playing",
        "returning": true
       }
      ],
@@ -174,9 +174,9 @@
        "name": "Ousmane Diomande",
        "shortName": "O. Diomande",
        "jersey": "2",
-       "doubtful": false,
-       "chance": null,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Illness - 75% chance of playing",
        "returning": false
       },
       {
@@ -184,9 +184,9 @@
        "name": "Jair Cunha",
        "shortName": "J. Cunha",
        "jersey": "23",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Knee injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       }
      ],
@@ -206,9 +206,9 @@
        "name": "Xaver Schlager",
        "shortName": "X. Schlager",
        "jersey": "21",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Knee injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
@@ -238,9 +238,9 @@
        "name": "Dan Ndoye",
        "shortName": "D. Ndoye",
        "jersey": "14",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Thigh injury - 75% chance of playing",
        "returning": false
       },
       {
@@ -306,10 +306,10 @@
        "returning": false
       },
       {
-       "espnId": "181312",
-       "name": "Tyrone Mings",
-       "shortName": "T. Mings",
-       "jersey": "5",
+       "espnId": "251100",
+       "name": "Pau Torres",
+       "shortName": "P. Torres",
+       "jersey": "14",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -409,6 +409,12 @@
       "out": "Alysson",
       "kind": "regular",
       "reason": "Usual starter (4 of last 5 matches)"
+     },
+     {
+      "in": "Pau Torres",
+      "out": "Tyrone Mings",
+      "kind": "unavailable",
+      "reason": "Suspended until 16 Jan"
      },
      {
       "in": "Ross Barkley",
@@ -930,10 +936,10 @@
        "returning": false
       },
       {
-       "espnId": "258491",
-       "name": "Frank Onyeka",
-       "shortName": "F. Onyeka",
-       "jersey": "16",
+       "espnId": "387659",
+       "name": "Caleb Yirenkyi",
+       "shortName": "C. Yirenkyi",
+       "jersey": "8",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -985,14 +991,7 @@
       }
      ]
     ],
-    "changes": [
-     {
-      "in": "Frank Onyeka",
-      "out": "Caleb Yirenkyi",
-      "kind": "unavailable",
-      "reason": "Suspended until 2 Jan"
-     }
-    ],
+    "changes": [],
     "basedOn": 5
    },
    "away": {
@@ -1254,9 +1253,9 @@
        "name": "João Pedro",
        "shortName": "João Pedro",
        "jersey": "9",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Knee injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       }
      ]
@@ -1520,10 +1519,10 @@
        "returning": false
       },
       {
-       "espnId": "219362",
-       "name": "Daichi Kamada",
-       "shortName": "D. Kamada",
-       "jersey": "18",
+       "espnId": "168421",
+       "name": "Will Hughes",
+       "shortName": "W. Hughes",
+       "jersey": "19",
        "doubtful": false,
        "chance": null,
        "news": "",
@@ -1555,6 +1554,12 @@
       "out": "Quinten Timber",
       "kind": "unavailable",
       "reason": "Ankle injury - Expected back 2 Jan"
+     },
+     {
+      "in": "Will Hughes",
+      "out": "Daichi Kamada",
+      "kind": "unavailable",
+      "reason": "Suspended until 6 Jan"
      }
     ],
     "basedOn": 5
@@ -1600,9 +1605,9 @@
        "name": "Malick Thiaw",
        "shortName": "M. Thiaw",
        "jersey": "12",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Head injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
@@ -2061,7 +2066,7 @@
        "jersey": "29",
        "doubtful": true,
        "chance": 75,
-       "news": "Unspecified injury - 75% chance of playing",
+       "news": "Leg injury - 75% chance of playing",
        "returning": false
       },
       {
@@ -2079,9 +2084,9 @@
        "name": "Víctor Muñoz",
        "shortName": "V. Muñoz",
        "jersey": "23",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Illness - 75% chance of playing",
        "returning": false
       }
      ],
@@ -2129,9 +2134,9 @@
        "name": "Olivier Boscagli",
        "shortName": "O. Boscagli",
        "jersey": "21",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Unspecified injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
@@ -2313,13 +2318,13 @@
        "returning": true
       },
       {
-       "espnId": "314858",
-       "name": "Andrey Santos",
-       "shortName": "A. Santos",
-       "jersey": "17",
-       "doubtful": false,
-       "chance": null,
-       "news": "",
+       "espnId": "259902",
+       "name": "Matheus Cunha",
+       "shortName": "M. Cunha",
+       "jersey": "10",
+       "doubtful": true,
+       "chance": 50,
+       "news": "Unspecified injury - 50% chance of playing",
        "returning": false
       }
      ],
@@ -2386,6 +2391,12 @@
       "out": "Amad Diallo",
       "kind": "regular",
       "reason": "Usual starter (3 of last 5 matches)"
+     },
+     {
+      "in": "Matheus Cunha",
+      "out": "Andrey Santos",
+      "kind": "unavailable",
+      "reason": "Suspended until 7 Jan"
      }
     ],
     "basedOn": 5
@@ -2407,10 +2418,10 @@
      ],
      [
       {
-       "espnId": "245916",
-       "name": "Justin Kluivert",
-       "shortName": "J. Kluivert",
-       "jersey": "19",
+       "espnId": "305684",
+       "name": "Adrien Truffert",
+       "shortName": "A. Truffert",
+       "jersey": "3",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -2431,9 +2442,9 @@
        "name": "James Hill",
        "shortName": "J. Hill",
        "jersey": "5",
-       "doubtful": false,
-       "chance": null,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Head injury - 75% chance of playing",
        "returning": false
       },
       {
@@ -2481,12 +2492,12 @@
        "returning": true
       },
       {
-       "espnId": "93435",
-       "name": "Ryan Christie",
-       "shortName": "R. Christie",
-       "jersey": "10",
+       "espnId": "223452",
+       "name": "Lewis Cook",
+       "shortName": "L. Cook",
+       "jersey": "4",
        "doubtful": false,
-       "chance": 100,
+       "chance": null,
        "news": "",
        "returning": false
       },
@@ -2522,10 +2533,10 @@
       "reason": "Usual starter (3 of last 5 matches)"
      },
      {
-      "in": "Justin Kluivert",
-      "out": "Adrien Truffert",
+      "in": "Lewis Cook",
+      "out": "Ryan Christie",
       "kind": "unavailable",
-      "reason": "Suspended until 2 Jan"
+      "reason": "Suspended until 5 Jan"
      }
     ],
     "basedOn": 5
@@ -2617,20 +2628,20 @@
        "name": "Enzo Le Fée",
        "shortName": "E. Le Fée",
        "jersey": "28",
-       "doubtful": true,
-       "chance": 50,
-       "news": "Knee injury - 50% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
-       "espnId": "356295",
-       "name": "Chris Rigg",
-       "shortName": "C. Rigg",
-       "jersey": "11",
-       "doubtful": true,
-       "chance": 50,
-       "news": "Unspecified injury - 50% chance of playing",
-       "returning": false
+       "espnId": "318090",
+       "name": "Nilson Angulo",
+       "shortName": "N. Angulo",
+       "jersey": "10",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
+       "returning": true
       },
       {
        "espnId": "290207",
@@ -2657,6 +2668,12 @@
      ]
     ],
     "changes": [
+     {
+      "in": "Nilson Angulo",
+      "out": "Chris Rigg",
+      "kind": "regular",
+      "reason": "Usual starter (4 of last 5 matches)"
+     },
      {
       "in": "Danny Ballard",
       "out": "Omar Alderete",
