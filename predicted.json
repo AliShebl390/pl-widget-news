@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T22:09:44Z",
+ "generatedAt": "2026-12-31T02:46:03Z",
  "event": null,
  "matches": {
   "77": {
@@ -338,10 +338,10 @@
      ],
      [
       {
-       "espnId": "152469",
-       "name": "Ross Barkley",
-       "shortName": "R. Barkley",
-       "jersey": "6",
+       "espnId": "301524",
+       "name": "João Gomes",
+       "shortName": "J. Gomes",
+       "jersey": "35",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -415,12 +415,6 @@
       "out": "Tyrone Mings",
       "kind": "unavailable",
       "reason": "Suspended until 16 Jan"
-     },
-     {
-      "in": "Ross Barkley",
-      "out": "João Gomes",
-      "kind": "unavailable",
-      "reason": "Suspended until 2 Jan"
      }
     ],
     "basedOn": 5
@@ -1720,14 +1714,14 @@
        "returning": true
       },
       {
-       "espnId": "356212",
-       "name": "Nobel Mendy",
-       "shortName": "N. Mendy",
-       "jersey": "32",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Thigh injury - 75% chance of playing",
-       "returning": true
+       "espnId": "392320",
+       "name": "Lucas Herrington",
+       "shortName": "L. Herrington",
+       "jersey": "22",
+       "doubtful": false,
+       "chance": null,
+       "news": "",
+       "returning": false
       },
       {
        "espnId": "168424",
@@ -1750,12 +1744,12 @@
        "returning": false
       },
       {
-       "espnId": "392320",
-       "name": "Lucas Herrington",
-       "shortName": "L. Herrington",
-       "jersey": "22",
+       "espnId": "311173",
+       "name": "Brooke Norton-Cuffy",
+       "shortName": "B. Norton-Cuffy",
+       "jersey": "18",
        "doubtful": false,
-       "chance": null,
+       "chance": 100,
        "news": "",
        "returning": false
       }
@@ -1804,10 +1798,10 @@
      ],
      [
       {
-       "espnId": "311173",
-       "name": "Brooke Norton-Cuffy",
-       "shortName": "B. Norton-Cuffy",
-       "jersey": "18",
+       "espnId": "277531",
+       "name": "Joe Gelhardt",
+       "shortName": "J. Gelhardt",
+       "jersey": "11",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -1823,19 +1817,13 @@
       "reason": "Usual starter (4 of last 5 matches)"
      },
      {
-      "in": "Nobel Mendy",
-      "out": "Lucas Herrington",
-      "kind": "regular",
-      "reason": "Usual starter (3 of last 5 matches)"
-     },
-     {
-      "in": "Lucas Herrington",
+      "in": "Brooke Norton-Cuffy",
       "out": "Lewie Coyle",
       "kind": "unavailable",
       "reason": "Concussion - Expected back 2 Jan"
      },
      {
-      "in": "Brooke Norton-Cuffy",
+      "in": "Joe Gelhardt",
       "out": "Oliver McBurnie",
       "kind": "unavailable",
       "reason": "Thigh injury - Unknown return date"
@@ -1996,12 +1984,12 @@
      ],
      [
       {
-       "espnId": "226177",
-       "name": "Kostas Tsimikas",
-       "shortName": "K. Tsimikas",
-       "jersey": "21",
+       "espnId": "323110",
+       "name": "Milos Kerkez",
+       "shortName": "M. Kerkez",
+       "jersey": "6",
        "doubtful": false,
-       "chance": null,
+       "chance": 100,
        "news": "",
        "returning": false
       },
@@ -2103,14 +2091,7 @@
       }
      ]
     ],
-    "changes": [
-     {
-      "in": "Kostas Tsimikas",
-      "out": "Milos Kerkez",
-      "kind": "unavailable",
-      "reason": "Suspended until 2 Jan"
-     }
-    ],
+    "changes": [],
     "basedOn": 5
    },
    "away": {
