@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T02:46:03Z",
+ "generatedAt": "2026-12-31T11:03:20Z",
  "event": null,
  "matches": {
   "77": {
@@ -234,13 +234,13 @@
      ],
      [
       {
-       "espnId": "275842",
-       "name": "Dan Ndoye",
-       "shortName": "D. Ndoye",
-       "jersey": "14",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Thigh injury - 75% chance of playing",
+       "espnId": "254118",
+       "name": "Nicolás Domínguez",
+       "shortName": "N. Domínguez",
+       "jersey": "8",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
@@ -273,6 +273,12 @@
       "out": "Nicolás Domínguez",
       "kind": "regular",
       "reason": "Usual starter (4 of last 5 matches)"
+     },
+     {
+      "in": "Nicolás Domínguez",
+      "out": "Dan Ndoye",
+      "kind": "unavailable",
+      "reason": "Thigh injury - 25% chance of playing"
      }
     ],
     "basedOn": 5
