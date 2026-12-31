@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T11:03:20Z",
+ "generatedAt": "2026-12-31T18:49:49Z",
  "event": null,
  "matches": {
   "77": {
@@ -1477,13 +1477,13 @@
        "returning": false
       },
       {
-       "espnId": "273495",
-       "name": "Dwight McNeil",
-       "shortName": "D. McNeil",
-       "jersey": "11",
-       "doubtful": false,
-       "chance": null,
-       "news": "",
+       "espnId": "282230",
+       "name": "Quinten Timber",
+       "shortName": "Q. Timber",
+       "jersey": "23",
+       "doubtful": true,
+       "chance": 50,
+       "news": "Ankle injury - 50% chance of playing",
        "returning": false
       },
       {
@@ -1548,12 +1548,6 @@
       "out": "Honest Ahanor",
       "kind": "unavailable",
       "reason": "Hamstring injury - Expected back 6 Jan"
-     },
-     {
-      "in": "Dwight McNeil",
-      "out": "Quinten Timber",
-      "kind": "unavailable",
-      "reason": "Ankle injury - Expected back 2 Jan"
      },
      {
       "in": "Will Hughes",
@@ -1750,13 +1744,13 @@
        "returning": false
       },
       {
-       "espnId": "311173",
-       "name": "Brooke Norton-Cuffy",
-       "shortName": "B. Norton-Cuffy",
-       "jersey": "18",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "espnId": "231826",
+       "name": "Lewie Coyle",
+       "shortName": "L. Coyle",
+       "jersey": "2",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Concussion - 75% chance of playing",
        "returning": false
       }
      ],
@@ -1804,10 +1798,10 @@
      ],
      [
       {
-       "espnId": "277531",
-       "name": "Joe Gelhardt",
-       "shortName": "J. Gelhardt",
-       "jersey": "11",
+       "espnId": "311173",
+       "name": "Brooke Norton-Cuffy",
+       "shortName": "B. Norton-Cuffy",
+       "jersey": "18",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -1824,12 +1818,6 @@
      },
      {
       "in": "Brooke Norton-Cuffy",
-      "out": "Lewie Coyle",
-      "kind": "unavailable",
-      "reason": "Concussion - Expected back 2 Jan"
-     },
-     {
-      "in": "Joe Gelhardt",
       "out": "Oliver McBurnie",
       "kind": "unavailable",
       "reason": "Thigh injury - Unknown return date"
