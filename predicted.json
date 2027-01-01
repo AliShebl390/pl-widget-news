@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T17:29:02Z",
+ "generatedAt": "2027-01-01T23:44:12Z",
  "event": 19,
  "matches": {
   "186": {
@@ -154,12 +154,12 @@
      ],
      [
       {
-       "espnId": "262594",
-       "name": "Vitaliy Mykolenko",
-       "shortName": "V. Mykolenko",
-       "jersey": "16",
+       "espnId": "283586",
+       "name": "Jake O'Brien",
+       "shortName": "J. O'Brien",
+       "jersey": "15",
        "doubtful": false,
-       "chance": 100,
+       "chance": null,
        "news": "",
        "returning": false
       },
@@ -168,9 +168,9 @@
        "name": "Jarrad Branthwaite",
        "shortName": "J. Branthwaite",
        "jersey": "4",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Knee injury - 75% chance of playing",
        "returning": false
       },
       {
@@ -210,9 +210,9 @@
        "name": "Hayden Hackney",
        "shortName": "H. Hackney",
        "jersey": "30",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Achilles injury - 75% chance of playing",
        "returning": true
       }
      ],
@@ -291,6 +291,12 @@
       "out": "Tyrique George",
       "kind": "regular",
       "reason": "Usual starter (3 of last 5 matches)"
+     },
+     {
+      "in": "Jake O'Brien",
+      "out": "Vitaliy Mykolenko",
+      "kind": "unavailable",
+      "reason": "Suspended until 16 Jan"
      }
     ],
     "basedOn": 5
