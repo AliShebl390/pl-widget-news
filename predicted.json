@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T23:44:12Z",
+ "generatedAt": "2027-01-02T14:33:48Z",
  "event": 19,
  "matches": {
   "186": {
@@ -468,9 +468,9 @@
        "name": "Luke Shaw",
        "shortName": "L. Shaw",
        "jersey": "23",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Illness - 75% chance of playing",
        "returning": false
       },
       {
@@ -506,10 +506,10 @@
        "returning": false
       },
       {
-       "espnId": "366781",
-       "name": "Patrick Dorgu",
-       "shortName": "P. Dorgu",
-       "jersey": "13",
+       "espnId": "314858",
+       "name": "Andrey Santos",
+       "shortName": "A. Santos",
+       "jersey": "17",
        "doubtful": false,
        "chance": 100,
        "news": "",
@@ -532,9 +532,9 @@
        "name": "Youri Tielemans",
        "shortName": "Y. Tielemans",
        "jersey": "18",
-       "doubtful": false,
-       "chance": 100,
-       "news": "",
+       "doubtful": true,
+       "chance": 75,
+       "news": "Knee injury - 75% chance of playing",
        "returning": false
       },
       {
@@ -567,12 +567,6 @@
       "out": "Patrick Dorgu",
       "kind": "regular",
       "reason": "Usual starter (3 of last 5 matches)"
-     },
-     {
-      "in": "Patrick Dorgu",
-      "out": "Andrey Santos",
-      "kind": "unavailable",
-      "reason": "Suspended until 7 Jan"
      }
     ],
     "basedOn": 5
@@ -1152,9 +1146,9 @@
        "name": "Milos Kerkez",
        "shortName": "M. Kerkez",
        "jersey": "6",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Illness - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": true
       },
       {
@@ -1216,9 +1210,9 @@
        "name": "Bradley Barcola",
        "shortName": "B. Barcola",
        "jersey": "29",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Leg injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": false
       },
       {
@@ -1236,9 +1230,9 @@
        "name": "Víctor Muñoz",
        "shortName": "V. Muñoz",
        "jersey": "23",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Illness - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": true
       }
      ],
@@ -1444,9 +1438,9 @@
        "name": "Ousmane Diomande",
        "shortName": "O. Diomande",
        "jersey": "2",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Illness - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": true
       },
       {
@@ -1496,9 +1490,9 @@
        "name": "Daniel Muñoz",
        "shortName": "D. Muñoz",
        "jersey": "27",
-       "doubtful": true,
-       "chance": 75,
-       "news": "Knee injury - 75% chance of playing",
+       "doubtful": false,
+       "chance": 100,
+       "news": "",
        "returning": true
       }
      ],
